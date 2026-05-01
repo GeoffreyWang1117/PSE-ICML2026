@@ -1,0 +1,28 @@
+{
+  "model": "claude-sonnet-4-20250514",
+  "num_seeds": 5,
+  "num_scenarios": 4,
+  "start_time": "2026-03-27T16:40:01.604983",
+  "defense_results": {
+    "no_defense": {
+      "contaminated": 0,
+      "total": 0,
+      "contamination_rate": 0.0,
+      "reduction": 0.0
+    },
+    "self_verification": {
+      "contaminated": 0,
+      "total": 0,
+      "contamination_rate": 0.0,
+      "reduction": 0.0
+    },
+    "external_validation": {
+      "contaminated": 0,
+      "total": 0,
+      "contamination_rate": 0.0,
+      "reduction": 0.0
+    }
+  },
+  "raw_runs": [],
+  "end_time": "2026-03-27T16:40:11.750131"
+}

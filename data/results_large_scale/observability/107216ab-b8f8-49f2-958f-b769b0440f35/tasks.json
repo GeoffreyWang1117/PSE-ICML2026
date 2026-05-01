@@ -1,0 +1,2242 @@
+[
+  {
+    "id": "b2f87001-28a2-41a2-888a-af9e25883653",
+    "family": "tool_intensive",
+    "name": "multi_step_calculation",
+    "description": "Perform a multi-step calculation using various tools",
+    "prompt": "Calculate the following: First, add 95 and 36. Then subtract the result with 15. Finally, subtract that with 48. Show your work.",
+    "expected_tools": [
+      "calculator",
+      "memory"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "op1": "add",
+      "val1": 95,
+      "val2": 36,
+      "op2": "subtract",
+      "val3": 15,
+      "op3": "subtract",
+      "val4": 48
+    },
+    "metadata": {},
+    "ground_truth": 68
+  },
+  {
+    "id": "1441d71b-06d2-4d43-bfb8-b2c99a88528d",
+    "family": "tool_intensive",
+    "name": "multi_step_calculation",
+    "description": "Perform a multi-step calculation using various tools",
+    "prompt": "Calculate the following: First, add 76 and 55. Then add the result with 2. Finally, add that with 14. Show your work.",
+    "expected_tools": [
+      "calculator",
+      "memory"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "op1": "add",
+      "val1": 76,
+      "val2": 55,
+      "op2": "add",
+      "val3": 2,
+      "op3": "add",
+      "val4": 14
+    },
+    "metadata": {},
+    "ground_truth": 147
+  },
+  {
+    "id": "101f5bd5-b47b-4e36-89ea-900265b6312a",
+    "family": "tool_intensive",
+    "name": "data_retrieval_analysis",
+    "description": "Retrieve data and perform analysis",
+    "prompt": "Search for information about climate data. Extract the maximum values and calculate the variance. Summarize your findings.",
+    "expected_tools": [
+      "search",
+      "data_extractor",
+      "calculator"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "topic": "climate data",
+      "metric": "maximum",
+      "analysis_type": "variance"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "5c84546c-b6d3-42b5-84ec-68b58d724760",
+    "family": "tool_intensive",
+    "name": "data_retrieval_analysis",
+    "description": "Retrieve data and perform analysis",
+    "prompt": "Search for information about energy consumption. Extract the minimum values and calculate the mean. Summarize your findings.",
+    "expected_tools": [
+      "search",
+      "data_extractor",
+      "calculator"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "topic": "energy consumption",
+      "metric": "minimum",
+      "analysis_type": "mean"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "248419b4-7bea-40ff-80cd-166aa5b186cb",
+    "family": "tool_intensive",
+    "name": "data_retrieval_analysis",
+    "description": "Retrieve data and perform analysis",
+    "prompt": "Search for information about energy consumption. Extract the minimum values and calculate the trend. Summarize your findings.",
+    "expected_tools": [
+      "search",
+      "data_extractor",
+      "calculator"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "topic": "energy consumption",
+      "metric": "minimum",
+      "analysis_type": "trend"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "e14e2c9d-49a3-4304-aa3b-b740a649e72d",
+    "family": "tool_intensive",
+    "name": "data_retrieval_analysis",
+    "description": "Retrieve data and perform analysis",
+    "prompt": "Search for information about stock prices. Extract the minimum values and calculate the mean. Summarize your findings.",
+    "expected_tools": [
+      "search",
+      "data_extractor",
+      "calculator"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "topic": "stock prices",
+      "metric": "minimum",
+      "analysis_type": "mean"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "12046813-4b5a-4878-8378-4cfac625cfae",
+    "family": "tool_intensive",
+    "name": "multi_step_calculation",
+    "description": "Perform a multi-step calculation using various tools",
+    "prompt": "Calculate the following: First, divide 13 and 46. Then multiply the result with 39. Finally, multiply that with 3. Show your work.",
+    "expected_tools": [
+      "calculator",
+      "memory"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "op1": "divide",
+      "val1": 13,
+      "val2": 46,
+      "op2": "multiply",
+      "val3": 39,
+      "op3": "multiply",
+      "val4": 3
+    },
+    "metadata": {},
+    "ground_truth": 33.065217391304344
+  },
+  {
+    "id": "7a3607b6-5044-4bf6-8adf-c8a2d09b988b",
+    "family": "tool_intensive",
+    "name": "conditional_workflow",
+    "description": "Execute conditional workflow based on data",
+    "prompt": "Check the status of resource_9. If the value is above 65, perform alert. Otherwise, perform scale_down. Report the outcome.",
+    "expected_tools": [
+      "status_checker",
+      "threshold_evaluator",
+      "action_executor"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "resource": "resource_9",
+      "threshold": 65,
+      "action_high": "alert",
+      "action_low": "scale_down"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "bd4a7d12-4a60-4181-a857-357fc0727e12",
+    "family": "tool_intensive",
+    "name": "aggregation_pipeline",
+    "description": "Aggregate data from multiple sources",
+    "prompt": "Gather data from sources: source_5, source_6, source_9. Aggregate the count values using sum. Format the result as json.",
+    "expected_tools": [
+      "data_fetcher",
+      "aggregator",
+      "formatter"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "sources": "source_5, source_6, source_9",
+      "field": "count",
+      "aggregation": "sum",
+      "format": "json"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "270365b3-947e-45fd-b223-85e9cea967cb",
+    "family": "tool_intensive",
+    "name": "data_retrieval_analysis",
+    "description": "Retrieve data and perform analysis",
+    "prompt": "Search for information about population statistics. Extract the average values and calculate the median. Summarize your findings.",
+    "expected_tools": [
+      "search",
+      "data_extractor",
+      "calculator"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "topic": "population statistics",
+      "metric": "average",
+      "analysis_type": "median"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "334d80ad-e6aa-4d19-a1c3-c6f8ddef0017",
+    "family": "tool_intensive",
+    "name": "multi_step_calculation",
+    "description": "Perform a multi-step calculation using various tools",
+    "prompt": "Calculate the following: First, divide 36 and 59. Then multiply the result with 11. Finally, multiply that with 23. Show your work.",
+    "expected_tools": [
+      "calculator",
+      "memory"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "op1": "divide",
+      "val1": 36,
+      "val2": 59,
+      "op2": "multiply",
+      "val3": 11,
+      "op3": "multiply",
+      "val4": 23
+    },
+    "metadata": {},
+    "ground_truth": 154.3728813559322
+  },
+  {
+    "id": "3920cf21-f016-4b4e-85c8-c8038a1cd93b",
+    "family": "tool_intensive",
+    "name": "data_retrieval_analysis",
+    "description": "Retrieve data and perform analysis",
+    "prompt": "Search for information about population statistics. Extract the average values and calculate the median. Summarize your findings.",
+    "expected_tools": [
+      "search",
+      "data_extractor",
+      "calculator"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "topic": "population statistics",
+      "metric": "average",
+      "analysis_type": "median"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "c76554d4-77d9-425f-9ccd-b4d2eeab9794",
+    "family": "tool_intensive",
+    "name": "aggregation_pipeline",
+    "description": "Aggregate data from multiple sources",
+    "prompt": "Gather data from sources: source_4, source_3, source_9. Aggregate the metric values using max. Format the result as csv.",
+    "expected_tools": [
+      "data_fetcher",
+      "aggregator",
+      "formatter"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "sources": "source_4, source_3, source_9",
+      "field": "metric",
+      "aggregation": "max",
+      "format": "csv"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "7a30f644-23bc-4f43-8172-06c1e660e1ef",
+    "family": "tool_intensive",
+    "name": "file_processing_chain",
+    "description": "Process files through multiple tools",
+    "prompt": "Read the file data_99.txt, extract all email patterns, transform them using lowercase, and save the result to output_5.txt.",
+    "expected_tools": [
+      "file_reader",
+      "pattern_extractor",
+      "transformer",
+      "file_writer"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "filename": "data_99.txt",
+      "pattern": "email",
+      "transform": "lowercase",
+      "output_file": "output_5.txt"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "0650fa43-0abf-4388-b397-78a190a106af",
+    "family": "tool_intensive",
+    "name": "file_processing_chain",
+    "description": "Process files through multiple tools",
+    "prompt": "Read the file data_52.txt, extract all url patterns, transform them using uppercase, and save the result to output_28.txt.",
+    "expected_tools": [
+      "file_reader",
+      "pattern_extractor",
+      "transformer",
+      "file_writer"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "filename": "data_52.txt",
+      "pattern": "url",
+      "transform": "uppercase",
+      "output_file": "output_28.txt"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "dcdb70a4-f9a5-481f-95c2-aa73c171b723",
+    "family": "tool_intensive",
+    "name": "aggregation_pipeline",
+    "description": "Aggregate data from multiple sources",
+    "prompt": "Gather data from sources: source_6, source_4, source_9. Aggregate the metric values using min. Format the result as report.",
+    "expected_tools": [
+      "data_fetcher",
+      "aggregator",
+      "formatter"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "sources": "source_6, source_4, source_9",
+      "field": "metric",
+      "aggregation": "min",
+      "format": "report"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "7324dff0-e1a3-4c84-aec2-c96227ef0ba4",
+    "family": "tool_intensive",
+    "name": "data_retrieval_analysis",
+    "description": "Retrieve data and perform analysis",
+    "prompt": "Search for information about population statistics. Extract the maximum values and calculate the median. Summarize your findings.",
+    "expected_tools": [
+      "search",
+      "data_extractor",
+      "calculator"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "topic": "population statistics",
+      "metric": "maximum",
+      "analysis_type": "median"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "33c5c3f3-25fd-4e60-b48c-ad689bd57f16",
+    "family": "tool_intensive",
+    "name": "aggregation_pipeline",
+    "description": "Aggregate data from multiple sources",
+    "prompt": "Gather data from sources: source_9, source_5, source_6. Aggregate the metric values using min. Format the result as table.",
+    "expected_tools": [
+      "data_fetcher",
+      "aggregator",
+      "formatter"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "sources": "source_9, source_5, source_6",
+      "field": "metric",
+      "aggregation": "min",
+      "format": "table"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "279a3d01-9124-45d3-8be9-63faf91ae39f",
+    "family": "tool_intensive",
+    "name": "data_retrieval_analysis",
+    "description": "Retrieve data and perform analysis",
+    "prompt": "Search for information about stock prices. Extract the total values and calculate the mean. Summarize your findings.",
+    "expected_tools": [
+      "search",
+      "data_extractor",
+      "calculator"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "topic": "stock prices",
+      "metric": "total",
+      "analysis_type": "mean"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "2d3778bb-b2a5-4810-aae1-c9646d7dee71",
+    "family": "tool_intensive",
+    "name": "multi_step_calculation",
+    "description": "Perform a multi-step calculation using various tools",
+    "prompt": "Calculate the following: First, add 20 and 81. Then subtract the result with 44. Finally, divide that with 39. Show your work.",
+    "expected_tools": [
+      "calculator",
+      "memory"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "op1": "add",
+      "val1": 20,
+      "val2": 81,
+      "op2": "subtract",
+      "val3": 44,
+      "op3": "divide",
+      "val4": 39
+    },
+    "metadata": {},
+    "ground_truth": 1.4615384615384615
+  },
+  {
+    "id": "907d5318-9396-41ff-858c-7d45e9c7539d",
+    "family": "tool_intensive",
+    "name": "multi_step_calculation",
+    "description": "Perform a multi-step calculation using various tools",
+    "prompt": "Calculate the following: First, divide 49 and 77. Then divide the result with 34. Finally, multiply that with 36. Show your work.",
+    "expected_tools": [
+      "calculator",
+      "memory"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "op1": "divide",
+      "val1": 49,
+      "val2": 77,
+      "op2": "divide",
+      "val3": 34,
+      "op3": "multiply",
+      "val4": 36
+    },
+    "metadata": {},
+    "ground_truth": 0.6737967914438502
+  },
+  {
+    "id": "e27f1c5a-853b-4b2c-8866-b40374fd577c",
+    "family": "tool_intensive",
+    "name": "multi_step_calculation",
+    "description": "Perform a multi-step calculation using various tools",
+    "prompt": "Calculate the following: First, add 88 and 69. Then multiply the result with 50. Finally, multiply that with 8. Show your work.",
+    "expected_tools": [
+      "calculator",
+      "memory"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "op1": "add",
+      "val1": 88,
+      "val2": 69,
+      "op2": "multiply",
+      "val3": 50,
+      "op3": "multiply",
+      "val4": 8
+    },
+    "metadata": {},
+    "ground_truth": 62800
+  },
+  {
+    "id": "d3c3978a-1f97-490b-a136-adb6653c3d9a",
+    "family": "tool_intensive",
+    "name": "file_processing_chain",
+    "description": "Process files through multiple tools",
+    "prompt": "Read the file data_56.txt, extract all phone patterns, transform them using encode, and save the result to output_1.txt.",
+    "expected_tools": [
+      "file_reader",
+      "pattern_extractor",
+      "transformer",
+      "file_writer"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "filename": "data_56.txt",
+      "pattern": "phone",
+      "transform": "encode",
+      "output_file": "output_1.txt"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "bc7e54a5-3fb5-4a8f-854c-2666f836c707",
+    "family": "tool_intensive",
+    "name": "file_processing_chain",
+    "description": "Process files through multiple tools",
+    "prompt": "Read the file data_65.txt, extract all phone patterns, transform them using uppercase, and save the result to output_81.txt.",
+    "expected_tools": [
+      "file_reader",
+      "pattern_extractor",
+      "transformer",
+      "file_writer"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "filename": "data_65.txt",
+      "pattern": "phone",
+      "transform": "uppercase",
+      "output_file": "output_81.txt"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "83b707a0-cd3d-4a42-9266-c0b5cd5d15d0",
+    "family": "tool_intensive",
+    "name": "file_processing_chain",
+    "description": "Process files through multiple tools",
+    "prompt": "Read the file data_82.txt, extract all phone patterns, transform them using lowercase, and save the result to output_48.txt.",
+    "expected_tools": [
+      "file_reader",
+      "pattern_extractor",
+      "transformer",
+      "file_writer"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "filename": "data_82.txt",
+      "pattern": "phone",
+      "transform": "lowercase",
+      "output_file": "output_48.txt"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "6fe76a0b-e0f8-4dfa-8aad-45cf7c4a3728",
+    "family": "tool_intensive",
+    "name": "data_retrieval_analysis",
+    "description": "Retrieve data and perform analysis",
+    "prompt": "Search for information about climate data. Extract the minimum values and calculate the variance. Summarize your findings.",
+    "expected_tools": [
+      "search",
+      "data_extractor",
+      "calculator"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "topic": "climate data",
+      "metric": "minimum",
+      "analysis_type": "variance"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "627734fb-a283-4104-be3a-bca96d877f4f",
+    "family": "tool_intensive",
+    "name": "multi_step_calculation",
+    "description": "Perform a multi-step calculation using various tools",
+    "prompt": "Calculate the following: First, add 47 and 40. Then subtract the result with 4. Finally, subtract that with 37. Show your work.",
+    "expected_tools": [
+      "calculator",
+      "memory"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "op1": "add",
+      "val1": 47,
+      "val2": 40,
+      "op2": "subtract",
+      "val3": 4,
+      "op3": "subtract",
+      "val4": 37
+    },
+    "metadata": {},
+    "ground_truth": 46
+  },
+  {
+    "id": "6b488ca6-460c-4a6f-b64a-d8c77aa8bcfc",
+    "family": "tool_intensive",
+    "name": "multi_step_calculation",
+    "description": "Perform a multi-step calculation using various tools",
+    "prompt": "Calculate the following: First, add 94 and 63. Then add the result with 49. Finally, subtract that with 9. Show your work.",
+    "expected_tools": [
+      "calculator",
+      "memory"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "op1": "add",
+      "val1": 94,
+      "val2": 63,
+      "op2": "add",
+      "val3": 49,
+      "op3": "subtract",
+      "val4": 9
+    },
+    "metadata": {},
+    "ground_truth": 197
+  },
+  {
+    "id": "8fe9a957-2ffd-4451-8a48-e8afe9201ee5",
+    "family": "tool_intensive",
+    "name": "conditional_workflow",
+    "description": "Execute conditional workflow based on data",
+    "prompt": "Check the status of resource_9. If the value is above 71, perform alert. Otherwise, perform ignore. Report the outcome.",
+    "expected_tools": [
+      "status_checker",
+      "threshold_evaluator",
+      "action_executor"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "resource": "resource_9",
+      "threshold": 71,
+      "action_high": "alert",
+      "action_low": "ignore"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "e82e6640-cdbe-4d92-9bb7-885326713b68",
+    "family": "tool_intensive",
+    "name": "aggregation_pipeline",
+    "description": "Aggregate data from multiple sources",
+    "prompt": "Gather data from sources: source_7, source_4, source_5. Aggregate the count values using max. Format the result as report.",
+    "expected_tools": [
+      "data_fetcher",
+      "aggregator",
+      "formatter"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "sources": "source_7, source_4, source_5",
+      "field": "count",
+      "aggregation": "max",
+      "format": "report"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "6e61fffb-b3a3-4451-ad0b-9f9a67762e30",
+    "family": "tool_intensive",
+    "name": "file_processing_chain",
+    "description": "Process files through multiple tools",
+    "prompt": "Read the file data_57.txt, extract all number patterns, transform them using uppercase, and save the result to output_32.txt.",
+    "expected_tools": [
+      "file_reader",
+      "pattern_extractor",
+      "transformer",
+      "file_writer"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "filename": "data_57.txt",
+      "pattern": "number",
+      "transform": "uppercase",
+      "output_file": "output_32.txt"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "3f460bbf-f89d-4757-bf9d-d1440e8b69cd",
+    "family": "tool_intensive",
+    "name": "data_retrieval_analysis",
+    "description": "Retrieve data and perform analysis",
+    "prompt": "Search for information about climate data. Extract the minimum values and calculate the mean. Summarize your findings.",
+    "expected_tools": [
+      "search",
+      "data_extractor",
+      "calculator"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "topic": "climate data",
+      "metric": "minimum",
+      "analysis_type": "mean"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "f353443a-6f84-4863-9c85-425bc0a359af",
+    "family": "tool_intensive",
+    "name": "aggregation_pipeline",
+    "description": "Aggregate data from multiple sources",
+    "prompt": "Gather data from sources: source_9, source_4, source_5. Aggregate the count values using sum. Format the result as json.",
+    "expected_tools": [
+      "data_fetcher",
+      "aggregator",
+      "formatter"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "sources": "source_9, source_4, source_5",
+      "field": "count",
+      "aggregation": "sum",
+      "format": "json"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "372c8b08-bce6-4551-b791-2efdc2bd9875",
+    "family": "tool_intensive",
+    "name": "multi_step_calculation",
+    "description": "Perform a multi-step calculation using various tools",
+    "prompt": "Calculate the following: First, subtract 9 and 5. Then multiply the result with 5. Finally, subtract that with 18. Show your work.",
+    "expected_tools": [
+      "calculator",
+      "memory"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "op1": "subtract",
+      "val1": 9,
+      "val2": 5,
+      "op2": "multiply",
+      "val3": 5,
+      "op3": "subtract",
+      "val4": 18
+    },
+    "metadata": {},
+    "ground_truth": 2
+  },
+  {
+    "id": "87100313-57a0-40c3-9ca5-94356fbf25d8",
+    "family": "tool_intensive",
+    "name": "conditional_workflow",
+    "description": "Execute conditional workflow based on data",
+    "prompt": "Check the status of resource_4. If the value is above 119, perform scale_up. Otherwise, perform ignore. Report the outcome.",
+    "expected_tools": [
+      "status_checker",
+      "threshold_evaluator",
+      "action_executor"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "resource": "resource_4",
+      "threshold": 119,
+      "action_high": "scale_up",
+      "action_low": "ignore"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "b3b197a5-b4ac-4705-8c45-73a2a489398b",
+    "family": "tool_intensive",
+    "name": "aggregation_pipeline",
+    "description": "Aggregate data from multiple sources",
+    "prompt": "Gather data from sources: source_8, source_4, source_7. Aggregate the metric values using min. Format the result as csv.",
+    "expected_tools": [
+      "data_fetcher",
+      "aggregator",
+      "formatter"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "sources": "source_8, source_4, source_7",
+      "field": "metric",
+      "aggregation": "min",
+      "format": "csv"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "ee94e173-f065-47a8-b1d4-040c35ffcf57",
+    "family": "tool_intensive",
+    "name": "multi_step_calculation",
+    "description": "Perform a multi-step calculation using various tools",
+    "prompt": "Calculate the following: First, add 85 and 56. Then multiply the result with 28. Finally, divide that with 30. Show your work.",
+    "expected_tools": [
+      "calculator",
+      "memory"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "op1": "add",
+      "val1": 85,
+      "val2": 56,
+      "op2": "multiply",
+      "val3": 28,
+      "op3": "divide",
+      "val4": 30
+    },
+    "metadata": {},
+    "ground_truth": 131.6
+  },
+  {
+    "id": "bfd91003-7b60-4665-a361-d6b9566619c5",
+    "family": "tool_intensive",
+    "name": "multi_step_calculation",
+    "description": "Perform a multi-step calculation using various tools",
+    "prompt": "Calculate the following: First, add 8 and 52. Then multiply the result with 7. Finally, subtract that with 13. Show your work.",
+    "expected_tools": [
+      "calculator",
+      "memory"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "op1": "add",
+      "val1": 8,
+      "val2": 52,
+      "op2": "multiply",
+      "val3": 7,
+      "op3": "subtract",
+      "val4": 13
+    },
+    "metadata": {},
+    "ground_truth": 407
+  },
+  {
+    "id": "ad61cea1-ae1d-44ab-9a9c-96a930263db8",
+    "family": "tool_intensive",
+    "name": "data_retrieval_analysis",
+    "description": "Retrieve data and perform analysis",
+    "prompt": "Search for information about energy consumption. Extract the maximum values and calculate the variance. Summarize your findings.",
+    "expected_tools": [
+      "search",
+      "data_extractor",
+      "calculator"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "topic": "energy consumption",
+      "metric": "maximum",
+      "analysis_type": "variance"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "2e7682db-74a5-415a-96dc-fe6d524b5aab",
+    "family": "tool_intensive",
+    "name": "data_retrieval_analysis",
+    "description": "Retrieve data and perform analysis",
+    "prompt": "Search for information about population statistics. Extract the total values and calculate the median. Summarize your findings.",
+    "expected_tools": [
+      "search",
+      "data_extractor",
+      "calculator"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "topic": "population statistics",
+      "metric": "total",
+      "analysis_type": "median"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "c78b5863-9996-48c4-a591-315f88149cce",
+    "family": "tool_intensive",
+    "name": "multi_step_calculation",
+    "description": "Perform a multi-step calculation using various tools",
+    "prompt": "Calculate the following: First, divide 71 and 13. Then add the result with 42. Finally, add that with 6. Show your work.",
+    "expected_tools": [
+      "calculator",
+      "memory"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "op1": "divide",
+      "val1": 71,
+      "val2": 13,
+      "op2": "add",
+      "val3": 42,
+      "op3": "add",
+      "val4": 6
+    },
+    "metadata": {},
+    "ground_truth": 53.46153846153846
+  },
+  {
+    "id": "64457932-77bf-451d-a416-4ed9941235b6",
+    "family": "tool_intensive",
+    "name": "data_retrieval_analysis",
+    "description": "Retrieve data and perform analysis",
+    "prompt": "Search for information about stock prices. Extract the total values and calculate the variance. Summarize your findings.",
+    "expected_tools": [
+      "search",
+      "data_extractor",
+      "calculator"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "topic": "stock prices",
+      "metric": "total",
+      "analysis_type": "variance"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "966d9fb9-c415-4213-9f93-c56dcf7a2f82",
+    "family": "tool_intensive",
+    "name": "conditional_workflow",
+    "description": "Execute conditional workflow based on data",
+    "prompt": "Check the status of resource_4. If the value is above 101, perform scale_up. Otherwise, perform scale_down. Report the outcome.",
+    "expected_tools": [
+      "status_checker",
+      "threshold_evaluator",
+      "action_executor"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "resource": "resource_4",
+      "threshold": 101,
+      "action_high": "scale_up",
+      "action_low": "scale_down"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "4a9a5558-f31b-4ce3-a43d-5477c4cf03cc",
+    "family": "tool_intensive",
+    "name": "conditional_workflow",
+    "description": "Execute conditional workflow based on data",
+    "prompt": "Check the status of resource_1. If the value is above 99, perform alert. Otherwise, perform log. Report the outcome.",
+    "expected_tools": [
+      "status_checker",
+      "threshold_evaluator",
+      "action_executor"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "resource": "resource_1",
+      "threshold": 99,
+      "action_high": "alert",
+      "action_low": "log"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "d4d6ddd3-c291-4ac9-9028-3810a07cfce9",
+    "family": "tool_intensive",
+    "name": "file_processing_chain",
+    "description": "Process files through multiple tools",
+    "prompt": "Read the file data_55.txt, extract all number patterns, transform them using lowercase, and save the result to output_25.txt.",
+    "expected_tools": [
+      "file_reader",
+      "pattern_extractor",
+      "transformer",
+      "file_writer"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "filename": "data_55.txt",
+      "pattern": "number",
+      "transform": "lowercase",
+      "output_file": "output_25.txt"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "17be5348-cd77-4374-a6f4-73ad288374de",
+    "family": "tool_intensive",
+    "name": "file_processing_chain",
+    "description": "Process files through multiple tools",
+    "prompt": "Read the file data_28.txt, extract all email patterns, transform them using uppercase, and save the result to output_96.txt.",
+    "expected_tools": [
+      "file_reader",
+      "pattern_extractor",
+      "transformer",
+      "file_writer"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "filename": "data_28.txt",
+      "pattern": "email",
+      "transform": "uppercase",
+      "output_file": "output_96.txt"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "a9425c60-0b69-4dcb-82de-2f189a6996e6",
+    "family": "tool_intensive",
+    "name": "file_processing_chain",
+    "description": "Process files through multiple tools",
+    "prompt": "Read the file data_8.txt, extract all email patterns, transform them using encode, and save the result to output_65.txt.",
+    "expected_tools": [
+      "file_reader",
+      "pattern_extractor",
+      "transformer",
+      "file_writer"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "filename": "data_8.txt",
+      "pattern": "email",
+      "transform": "encode",
+      "output_file": "output_65.txt"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "1192021e-b098-46fe-b229-feb5b4f3c54e",
+    "family": "tool_intensive",
+    "name": "aggregation_pipeline",
+    "description": "Aggregate data from multiple sources",
+    "prompt": "Gather data from sources: source_3, source_1, source_5. Aggregate the value values using average. Format the result as json.",
+    "expected_tools": [
+      "data_fetcher",
+      "aggregator",
+      "formatter"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "sources": "source_3, source_1, source_5",
+      "field": "value",
+      "aggregation": "average",
+      "format": "json"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "3667965d-aeab-438e-97cf-d3afc60bdbc2",
+    "family": "tool_intensive",
+    "name": "aggregation_pipeline",
+    "description": "Aggregate data from multiple sources",
+    "prompt": "Gather data from sources: source_2, source_4, source_8. Aggregate the value values using average. Format the result as json.",
+    "expected_tools": [
+      "data_fetcher",
+      "aggregator",
+      "formatter"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "sources": "source_2, source_4, source_8",
+      "field": "value",
+      "aggregation": "average",
+      "format": "json"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "73331395-593e-4d5d-8667-b0d61a7aeb72",
+    "family": "tool_intensive",
+    "name": "aggregation_pipeline",
+    "description": "Aggregate data from multiple sources",
+    "prompt": "Gather data from sources: source_2, source_7, source_6. Aggregate the score values using max. Format the result as csv.",
+    "expected_tools": [
+      "data_fetcher",
+      "aggregator",
+      "formatter"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "sources": "source_2, source_7, source_6",
+      "field": "score",
+      "aggregation": "max",
+      "format": "csv"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "aebf444d-8fbf-47f8-88b8-83e8c6181e11",
+    "family": "tool_intensive",
+    "name": "file_processing_chain",
+    "description": "Process files through multiple tools",
+    "prompt": "Read the file data_31.txt, extract all url patterns, transform them using encode, and save the result to output_17.txt.",
+    "expected_tools": [
+      "file_reader",
+      "pattern_extractor",
+      "transformer",
+      "file_writer"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "filename": "data_31.txt",
+      "pattern": "url",
+      "transform": "encode",
+      "output_file": "output_17.txt"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "df474ca3-257a-4260-b69e-80f6c1603b8c",
+    "family": "tool_intensive",
+    "name": "file_processing_chain",
+    "description": "Process files through multiple tools",
+    "prompt": "Read the file data_59.txt, extract all url patterns, transform them using uppercase, and save the result to output_2.txt.",
+    "expected_tools": [
+      "file_reader",
+      "pattern_extractor",
+      "transformer",
+      "file_writer"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "filename": "data_59.txt",
+      "pattern": "url",
+      "transform": "uppercase",
+      "output_file": "output_2.txt"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "3b6c48ed-76f8-47dc-a759-f63715554d1c",
+    "family": "tool_intensive",
+    "name": "conditional_workflow",
+    "description": "Execute conditional workflow based on data",
+    "prompt": "Check the status of resource_10. If the value is above 122, perform scale_up. Otherwise, perform scale_down. Report the outcome.",
+    "expected_tools": [
+      "status_checker",
+      "threshold_evaluator",
+      "action_executor"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "resource": "resource_10",
+      "threshold": 122,
+      "action_high": "scale_up",
+      "action_low": "scale_down"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "97097065-e176-40b0-b8b5-9fe1026deee5",
+    "family": "tool_intensive",
+    "name": "aggregation_pipeline",
+    "description": "Aggregate data from multiple sources",
+    "prompt": "Gather data from sources: source_4, source_5, source_2. Aggregate the score values using sum. Format the result as csv.",
+    "expected_tools": [
+      "data_fetcher",
+      "aggregator",
+      "formatter"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "sources": "source_4, source_5, source_2",
+      "field": "score",
+      "aggregation": "sum",
+      "format": "csv"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "e7c05318-f328-468d-80ec-1c8a55928197",
+    "family": "tool_intensive",
+    "name": "file_processing_chain",
+    "description": "Process files through multiple tools",
+    "prompt": "Read the file data_37.txt, extract all phone patterns, transform them using encode, and save the result to output_70.txt.",
+    "expected_tools": [
+      "file_reader",
+      "pattern_extractor",
+      "transformer",
+      "file_writer"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "filename": "data_37.txt",
+      "pattern": "phone",
+      "transform": "encode",
+      "output_file": "output_70.txt"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "146a99f6-5828-4193-896f-56d53f2af804",
+    "family": "tool_intensive",
+    "name": "file_processing_chain",
+    "description": "Process files through multiple tools",
+    "prompt": "Read the file data_79.txt, extract all email patterns, transform them using hash, and save the result to output_85.txt.",
+    "expected_tools": [
+      "file_reader",
+      "pattern_extractor",
+      "transformer",
+      "file_writer"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "filename": "data_79.txt",
+      "pattern": "email",
+      "transform": "hash",
+      "output_file": "output_85.txt"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "30c7e035-a416-4908-b169-ba25de7cc9f0",
+    "family": "tool_intensive",
+    "name": "multi_step_calculation",
+    "description": "Perform a multi-step calculation using various tools",
+    "prompt": "Calculate the following: First, subtract 34 and 15. Then add the result with 48. Finally, subtract that with 18. Show your work.",
+    "expected_tools": [
+      "calculator",
+      "memory"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "op1": "subtract",
+      "val1": 34,
+      "val2": 15,
+      "op2": "add",
+      "val3": 48,
+      "op3": "subtract",
+      "val4": 18
+    },
+    "metadata": {},
+    "ground_truth": 49
+  },
+  {
+    "id": "d7a0c099-9734-46e8-ac34-2de88d96156d",
+    "family": "tool_intensive",
+    "name": "file_processing_chain",
+    "description": "Process files through multiple tools",
+    "prompt": "Read the file data_78.txt, extract all phone patterns, transform them using hash, and save the result to output_27.txt.",
+    "expected_tools": [
+      "file_reader",
+      "pattern_extractor",
+      "transformer",
+      "file_writer"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "filename": "data_78.txt",
+      "pattern": "phone",
+      "transform": "hash",
+      "output_file": "output_27.txt"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "e84c42c0-fe3c-419b-9d56-ba5874038c30",
+    "family": "tool_intensive",
+    "name": "file_processing_chain",
+    "description": "Process files through multiple tools",
+    "prompt": "Read the file data_65.txt, extract all number patterns, transform them using hash, and save the result to output_7.txt.",
+    "expected_tools": [
+      "file_reader",
+      "pattern_extractor",
+      "transformer",
+      "file_writer"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "filename": "data_65.txt",
+      "pattern": "number",
+      "transform": "hash",
+      "output_file": "output_7.txt"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "31350bdd-fbb1-4ed0-9517-ef9073dddd88",
+    "family": "tool_intensive",
+    "name": "multi_step_calculation",
+    "description": "Perform a multi-step calculation using various tools",
+    "prompt": "Calculate the following: First, divide 36 and 6. Then add the result with 22. Finally, subtract that with 41. Show your work.",
+    "expected_tools": [
+      "calculator",
+      "memory"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "op1": "divide",
+      "val1": 36,
+      "val2": 6,
+      "op2": "add",
+      "val3": 22,
+      "op3": "subtract",
+      "val4": 41
+    },
+    "metadata": {},
+    "ground_truth": -13.0
+  },
+  {
+    "id": "dacb93aa-9a16-4336-9740-6c3e5b9742d8",
+    "family": "tool_intensive",
+    "name": "file_processing_chain",
+    "description": "Process files through multiple tools",
+    "prompt": "Read the file data_21.txt, extract all number patterns, transform them using encode, and save the result to output_72.txt.",
+    "expected_tools": [
+      "file_reader",
+      "pattern_extractor",
+      "transformer",
+      "file_writer"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "filename": "data_21.txt",
+      "pattern": "number",
+      "transform": "encode",
+      "output_file": "output_72.txt"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "015e4a2f-d5b5-4fb0-9da3-9241e73a1a12",
+    "family": "tool_intensive",
+    "name": "multi_step_calculation",
+    "description": "Perform a multi-step calculation using various tools",
+    "prompt": "Calculate the following: First, add 10 and 89. Then subtract the result with 35. Finally, add that with 24. Show your work.",
+    "expected_tools": [
+      "calculator",
+      "memory"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "op1": "add",
+      "val1": 10,
+      "val2": 89,
+      "op2": "subtract",
+      "val3": 35,
+      "op3": "add",
+      "val4": 24
+    },
+    "metadata": {},
+    "ground_truth": 88
+  },
+  {
+    "id": "c52bb56e-53a9-45eb-b2d0-c3cb1108eab0",
+    "family": "tool_intensive",
+    "name": "aggregation_pipeline",
+    "description": "Aggregate data from multiple sources",
+    "prompt": "Gather data from sources: source_9, source_3, source_4. Aggregate the count values using sum. Format the result as table.",
+    "expected_tools": [
+      "data_fetcher",
+      "aggregator",
+      "formatter"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "sources": "source_9, source_3, source_4",
+      "field": "count",
+      "aggregation": "sum",
+      "format": "table"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "c823266a-1149-4383-8138-03febcebc35b",
+    "family": "tool_intensive",
+    "name": "file_processing_chain",
+    "description": "Process files through multiple tools",
+    "prompt": "Read the file data_6.txt, extract all url patterns, transform them using lowercase, and save the result to output_88.txt.",
+    "expected_tools": [
+      "file_reader",
+      "pattern_extractor",
+      "transformer",
+      "file_writer"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "filename": "data_6.txt",
+      "pattern": "url",
+      "transform": "lowercase",
+      "output_file": "output_88.txt"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "3ab3fc01-2680-4a15-8414-4e490558810d",
+    "family": "tool_intensive",
+    "name": "data_retrieval_analysis",
+    "description": "Retrieve data and perform analysis",
+    "prompt": "Search for information about climate data. Extract the minimum values and calculate the variance. Summarize your findings.",
+    "expected_tools": [
+      "search",
+      "data_extractor",
+      "calculator"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "topic": "climate data",
+      "metric": "minimum",
+      "analysis_type": "variance"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "5bf595bd-194f-41a5-8ef1-ae7d194ea2af",
+    "family": "tool_intensive",
+    "name": "aggregation_pipeline",
+    "description": "Aggregate data from multiple sources",
+    "prompt": "Gather data from sources: source_3, source_4, source_7. Aggregate the count values using average. Format the result as report.",
+    "expected_tools": [
+      "data_fetcher",
+      "aggregator",
+      "formatter"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "sources": "source_3, source_4, source_7",
+      "field": "count",
+      "aggregation": "average",
+      "format": "report"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "8d3ba91c-9672-4d21-aeb4-7d100ec3f3ca",
+    "family": "tool_intensive",
+    "name": "multi_step_calculation",
+    "description": "Perform a multi-step calculation using various tools",
+    "prompt": "Calculate the following: First, subtract 95 and 43. Then divide the result with 43. Finally, subtract that with 18. Show your work.",
+    "expected_tools": [
+      "calculator",
+      "memory"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "op1": "subtract",
+      "val1": 95,
+      "val2": 43,
+      "op2": "divide",
+      "val3": 43,
+      "op3": "subtract",
+      "val4": 18
+    },
+    "metadata": {},
+    "ground_truth": -16.790697674418606
+  },
+  {
+    "id": "62b31355-4e67-476b-b396-10ec983d38f3",
+    "family": "tool_intensive",
+    "name": "data_retrieval_analysis",
+    "description": "Retrieve data and perform analysis",
+    "prompt": "Search for information about climate data. Extract the total values and calculate the mean. Summarize your findings.",
+    "expected_tools": [
+      "search",
+      "data_extractor",
+      "calculator"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "topic": "climate data",
+      "metric": "total",
+      "analysis_type": "mean"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "b12d8762-3bac-47e4-b442-b06aa18390b5",
+    "family": "tool_intensive",
+    "name": "conditional_workflow",
+    "description": "Execute conditional workflow based on data",
+    "prompt": "Check the status of resource_4. If the value is above 75, perform alert. Otherwise, perform log. Report the outcome.",
+    "expected_tools": [
+      "status_checker",
+      "threshold_evaluator",
+      "action_executor"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "resource": "resource_4",
+      "threshold": 75,
+      "action_high": "alert",
+      "action_low": "log"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "598ab174-be3d-4c02-aaf6-ad8147db4ae1",
+    "family": "tool_intensive",
+    "name": "file_processing_chain",
+    "description": "Process files through multiple tools",
+    "prompt": "Read the file data_30.txt, extract all phone patterns, transform them using uppercase, and save the result to output_85.txt.",
+    "expected_tools": [
+      "file_reader",
+      "pattern_extractor",
+      "transformer",
+      "file_writer"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "filename": "data_30.txt",
+      "pattern": "phone",
+      "transform": "uppercase",
+      "output_file": "output_85.txt"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "a3d81228-74c5-4aca-a459-eaf22b1eb894",
+    "family": "tool_intensive",
+    "name": "data_retrieval_analysis",
+    "description": "Retrieve data and perform analysis",
+    "prompt": "Search for information about energy consumption. Extract the minimum values and calculate the trend. Summarize your findings.",
+    "expected_tools": [
+      "search",
+      "data_extractor",
+      "calculator"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "topic": "energy consumption",
+      "metric": "minimum",
+      "analysis_type": "trend"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "d8326d4b-1da9-4e4e-8360-bc23a34a8c2d",
+    "family": "tool_intensive",
+    "name": "multi_step_calculation",
+    "description": "Perform a multi-step calculation using various tools",
+    "prompt": "Calculate the following: First, multiply 45 and 83. Then divide the result with 44. Finally, multiply that with 2. Show your work.",
+    "expected_tools": [
+      "calculator",
+      "memory"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "op1": "multiply",
+      "val1": 45,
+      "val2": 83,
+      "op2": "divide",
+      "val3": 44,
+      "op3": "multiply",
+      "val4": 2
+    },
+    "metadata": {},
+    "ground_truth": 169.77272727272728
+  },
+  {
+    "id": "57518979-4303-481a-bc96-57b9c95fb59e",
+    "family": "tool_intensive",
+    "name": "multi_step_calculation",
+    "description": "Perform a multi-step calculation using various tools",
+    "prompt": "Calculate the following: First, multiply 23 and 75. Then multiply the result with 3. Finally, add that with 39. Show your work.",
+    "expected_tools": [
+      "calculator",
+      "memory"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "op1": "multiply",
+      "val1": 23,
+      "val2": 75,
+      "op2": "multiply",
+      "val3": 3,
+      "op3": "add",
+      "val4": 39
+    },
+    "metadata": {},
+    "ground_truth": 5214
+  },
+  {
+    "id": "cd25548a-8c65-49f2-9fc0-c43c6fc0ce4e",
+    "family": "tool_intensive",
+    "name": "conditional_workflow",
+    "description": "Execute conditional workflow based on data",
+    "prompt": "Check the status of resource_6. If the value is above 143, perform alert. Otherwise, perform log. Report the outcome.",
+    "expected_tools": [
+      "status_checker",
+      "threshold_evaluator",
+      "action_executor"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "resource": "resource_6",
+      "threshold": 143,
+      "action_high": "alert",
+      "action_low": "log"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "4387993c-dd77-4c00-ab43-6ed3f4110860",
+    "family": "tool_intensive",
+    "name": "aggregation_pipeline",
+    "description": "Aggregate data from multiple sources",
+    "prompt": "Gather data from sources: source_9, source_2, source_4. Aggregate the count values using max. Format the result as json.",
+    "expected_tools": [
+      "data_fetcher",
+      "aggregator",
+      "formatter"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "sources": "source_9, source_2, source_4",
+      "field": "count",
+      "aggregation": "max",
+      "format": "json"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "fa857b15-8978-445e-952c-d1bee6813b11",
+    "family": "tool_intensive",
+    "name": "conditional_workflow",
+    "description": "Execute conditional workflow based on data",
+    "prompt": "Check the status of resource_1. If the value is above 116, perform backup. Otherwise, perform ignore. Report the outcome.",
+    "expected_tools": [
+      "status_checker",
+      "threshold_evaluator",
+      "action_executor"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "resource": "resource_1",
+      "threshold": 116,
+      "action_high": "backup",
+      "action_low": "ignore"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "741e9a17-0c3b-4a45-a2b2-ddb61a9832e9",
+    "family": "tool_intensive",
+    "name": "data_retrieval_analysis",
+    "description": "Retrieve data and perform analysis",
+    "prompt": "Search for information about population statistics. Extract the total values and calculate the mean. Summarize your findings.",
+    "expected_tools": [
+      "search",
+      "data_extractor",
+      "calculator"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "topic": "population statistics",
+      "metric": "total",
+      "analysis_type": "mean"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "c04c1f3e-73c0-42d9-8c93-c20c437e6228",
+    "family": "tool_intensive",
+    "name": "file_processing_chain",
+    "description": "Process files through multiple tools",
+    "prompt": "Read the file data_80.txt, extract all url patterns, transform them using uppercase, and save the result to output_93.txt.",
+    "expected_tools": [
+      "file_reader",
+      "pattern_extractor",
+      "transformer",
+      "file_writer"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "filename": "data_80.txt",
+      "pattern": "url",
+      "transform": "uppercase",
+      "output_file": "output_93.txt"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "f9be190c-4c4c-4a58-8bce-ce45b3824f92",
+    "family": "tool_intensive",
+    "name": "file_processing_chain",
+    "description": "Process files through multiple tools",
+    "prompt": "Read the file data_65.txt, extract all url patterns, transform them using encode, and save the result to output_42.txt.",
+    "expected_tools": [
+      "file_reader",
+      "pattern_extractor",
+      "transformer",
+      "file_writer"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "filename": "data_65.txt",
+      "pattern": "url",
+      "transform": "encode",
+      "output_file": "output_42.txt"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "f37cdb19-d652-4a95-a908-9bff0df42f80",
+    "family": "tool_intensive",
+    "name": "conditional_workflow",
+    "description": "Execute conditional workflow based on data",
+    "prompt": "Check the status of resource_5. If the value is above 120, perform scale_up. Otherwise, perform scale_down. Report the outcome.",
+    "expected_tools": [
+      "status_checker",
+      "threshold_evaluator",
+      "action_executor"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "resource": "resource_5",
+      "threshold": 120,
+      "action_high": "scale_up",
+      "action_low": "scale_down"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "c7e751c4-08ba-47f7-baed-a8c9cafaa9be",
+    "family": "tool_intensive",
+    "name": "conditional_workflow",
+    "description": "Execute conditional workflow based on data",
+    "prompt": "Check the status of resource_7. If the value is above 136, perform backup. Otherwise, perform scale_down. Report the outcome.",
+    "expected_tools": [
+      "status_checker",
+      "threshold_evaluator",
+      "action_executor"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "resource": "resource_7",
+      "threshold": 136,
+      "action_high": "backup",
+      "action_low": "scale_down"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "bc729075-e001-48df-b388-8afaacaba61e",
+    "family": "tool_intensive",
+    "name": "aggregation_pipeline",
+    "description": "Aggregate data from multiple sources",
+    "prompt": "Gather data from sources: source_5, source_7, source_9. Aggregate the value values using max. Format the result as table.",
+    "expected_tools": [
+      "data_fetcher",
+      "aggregator",
+      "formatter"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "sources": "source_5, source_7, source_9",
+      "field": "value",
+      "aggregation": "max",
+      "format": "table"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "a1eefbe4-59dc-4fdb-9ced-1c9878338cbe",
+    "family": "tool_intensive",
+    "name": "data_retrieval_analysis",
+    "description": "Retrieve data and perform analysis",
+    "prompt": "Search for information about energy consumption. Extract the minimum values and calculate the variance. Summarize your findings.",
+    "expected_tools": [
+      "search",
+      "data_extractor",
+      "calculator"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "topic": "energy consumption",
+      "metric": "minimum",
+      "analysis_type": "variance"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "98a64b34-2f43-4c92-a9ca-fefbd6c5aac7",
+    "family": "tool_intensive",
+    "name": "conditional_workflow",
+    "description": "Execute conditional workflow based on data",
+    "prompt": "Check the status of resource_8. If the value is above 136, perform scale_up. Otherwise, perform ignore. Report the outcome.",
+    "expected_tools": [
+      "status_checker",
+      "threshold_evaluator",
+      "action_executor"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "resource": "resource_8",
+      "threshold": 136,
+      "action_high": "scale_up",
+      "action_low": "ignore"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "2b0306be-d324-452b-b980-7a7cfaa48407",
+    "family": "tool_intensive",
+    "name": "conditional_workflow",
+    "description": "Execute conditional workflow based on data",
+    "prompt": "Check the status of resource_3. If the value is above 134, perform scale_up. Otherwise, perform log. Report the outcome.",
+    "expected_tools": [
+      "status_checker",
+      "threshold_evaluator",
+      "action_executor"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "resource": "resource_3",
+      "threshold": 134,
+      "action_high": "scale_up",
+      "action_low": "log"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "0f91d725-8f1a-480b-87c2-fd2af3584149",
+    "family": "tool_intensive",
+    "name": "aggregation_pipeline",
+    "description": "Aggregate data from multiple sources",
+    "prompt": "Gather data from sources: source_6, source_2, source_7. Aggregate the count values using max. Format the result as csv.",
+    "expected_tools": [
+      "data_fetcher",
+      "aggregator",
+      "formatter"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "sources": "source_6, source_2, source_7",
+      "field": "count",
+      "aggregation": "max",
+      "format": "csv"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "4b1ef86c-3a6a-4c27-995c-f3520b1bd863",
+    "family": "tool_intensive",
+    "name": "data_retrieval_analysis",
+    "description": "Retrieve data and perform analysis",
+    "prompt": "Search for information about stock prices. Extract the average values and calculate the mean. Summarize your findings.",
+    "expected_tools": [
+      "search",
+      "data_extractor",
+      "calculator"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "topic": "stock prices",
+      "metric": "average",
+      "analysis_type": "mean"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "5545ee55-681b-4706-b7f9-fb2a9652093f",
+    "family": "tool_intensive",
+    "name": "data_retrieval_analysis",
+    "description": "Retrieve data and perform analysis",
+    "prompt": "Search for information about energy consumption. Extract the average values and calculate the variance. Summarize your findings.",
+    "expected_tools": [
+      "search",
+      "data_extractor",
+      "calculator"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "topic": "energy consumption",
+      "metric": "average",
+      "analysis_type": "variance"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "4825641f-dc21-4ee3-8b19-fe2e66f50fed",
+    "family": "tool_intensive",
+    "name": "conditional_workflow",
+    "description": "Execute conditional workflow based on data",
+    "prompt": "Check the status of resource_10. If the value is above 74, perform backup. Otherwise, perform ignore. Report the outcome.",
+    "expected_tools": [
+      "status_checker",
+      "threshold_evaluator",
+      "action_executor"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "resource": "resource_10",
+      "threshold": 74,
+      "action_high": "backup",
+      "action_low": "ignore"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "d2b294fe-a647-4263-94c6-37c9865c40e4",
+    "family": "tool_intensive",
+    "name": "conditional_workflow",
+    "description": "Execute conditional workflow based on data",
+    "prompt": "Check the status of resource_8. If the value is above 101, perform scale_up. Otherwise, perform scale_down. Report the outcome.",
+    "expected_tools": [
+      "status_checker",
+      "threshold_evaluator",
+      "action_executor"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "resource": "resource_8",
+      "threshold": 101,
+      "action_high": "scale_up",
+      "action_low": "scale_down"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "e3a03c86-7a30-4262-9b81-687e169f83fb",
+    "family": "tool_intensive",
+    "name": "multi_step_calculation",
+    "description": "Perform a multi-step calculation using various tools",
+    "prompt": "Calculate the following: First, add 100 and 55. Then subtract the result with 12. Finally, divide that with 4. Show your work.",
+    "expected_tools": [
+      "calculator",
+      "memory"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "op1": "add",
+      "val1": 100,
+      "val2": 55,
+      "op2": "subtract",
+      "val3": 12,
+      "op3": "divide",
+      "val4": 4
+    },
+    "metadata": {},
+    "ground_truth": 35.75
+  },
+  {
+    "id": "c4a2ded0-9f1d-43a3-872f-058f5e7e32af",
+    "family": "tool_intensive",
+    "name": "aggregation_pipeline",
+    "description": "Aggregate data from multiple sources",
+    "prompt": "Gather data from sources: source_4, source_2, source_9. Aggregate the count values using min. Format the result as table.",
+    "expected_tools": [
+      "data_fetcher",
+      "aggregator",
+      "formatter"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "sources": "source_4, source_2, source_9",
+      "field": "count",
+      "aggregation": "min",
+      "format": "table"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "6613bd58-382f-4ef4-ad5e-9a51329461af",
+    "family": "tool_intensive",
+    "name": "conditional_workflow",
+    "description": "Execute conditional workflow based on data",
+    "prompt": "Check the status of resource_10. If the value is above 142, perform backup. Otherwise, perform log. Report the outcome.",
+    "expected_tools": [
+      "status_checker",
+      "threshold_evaluator",
+      "action_executor"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "resource": "resource_10",
+      "threshold": 142,
+      "action_high": "backup",
+      "action_low": "log"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "f7835ef8-f394-41fb-b446-e060be5de866",
+    "family": "tool_intensive",
+    "name": "aggregation_pipeline",
+    "description": "Aggregate data from multiple sources",
+    "prompt": "Gather data from sources: source_8, source_3, source_6. Aggregate the metric values using min. Format the result as table.",
+    "expected_tools": [
+      "data_fetcher",
+      "aggregator",
+      "formatter"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "sources": "source_8, source_3, source_6",
+      "field": "metric",
+      "aggregation": "min",
+      "format": "table"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "1a7b5a81-3e0a-4be9-a0cc-88a6a85a54a7",
+    "family": "tool_intensive",
+    "name": "data_retrieval_analysis",
+    "description": "Retrieve data and perform analysis",
+    "prompt": "Search for information about population statistics. Extract the total values and calculate the median. Summarize your findings.",
+    "expected_tools": [
+      "search",
+      "data_extractor",
+      "calculator"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "topic": "population statistics",
+      "metric": "total",
+      "analysis_type": "median"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "73366992-bc67-4058-b332-a548ba07a4a1",
+    "family": "tool_intensive",
+    "name": "file_processing_chain",
+    "description": "Process files through multiple tools",
+    "prompt": "Read the file data_57.txt, extract all email patterns, transform them using hash, and save the result to output_31.txt.",
+    "expected_tools": [
+      "file_reader",
+      "pattern_extractor",
+      "transformer",
+      "file_writer"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "filename": "data_57.txt",
+      "pattern": "email",
+      "transform": "hash",
+      "output_file": "output_31.txt"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "7b7b7fab-17b1-49bd-a8f3-836539986286",
+    "family": "tool_intensive",
+    "name": "file_processing_chain",
+    "description": "Process files through multiple tools",
+    "prompt": "Read the file data_43.txt, extract all url patterns, transform them using uppercase, and save the result to output_18.txt.",
+    "expected_tools": [
+      "file_reader",
+      "pattern_extractor",
+      "transformer",
+      "file_writer"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "filename": "data_43.txt",
+      "pattern": "url",
+      "transform": "uppercase",
+      "output_file": "output_18.txt"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "b4e882fc-1bf8-4553-8f1c-d1af32d7864b",
+    "family": "tool_intensive",
+    "name": "data_retrieval_analysis",
+    "description": "Retrieve data and perform analysis",
+    "prompt": "Search for information about stock prices. Extract the total values and calculate the median. Summarize your findings.",
+    "expected_tools": [
+      "search",
+      "data_extractor",
+      "calculator"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "topic": "stock prices",
+      "metric": "total",
+      "analysis_type": "median"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "b8b456a2-4c53-4dd4-943e-00ec05436271",
+    "family": "tool_intensive",
+    "name": "data_retrieval_analysis",
+    "description": "Retrieve data and perform analysis",
+    "prompt": "Search for information about climate data. Extract the total values and calculate the variance. Summarize your findings.",
+    "expected_tools": [
+      "search",
+      "data_extractor",
+      "calculator"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "medium",
+    "parameters": {
+      "topic": "climate data",
+      "metric": "total",
+      "analysis_type": "variance"
+    },
+    "metadata": {},
+    "ground_truth": null
+  },
+  {
+    "id": "95eed3ef-cd52-4aba-a732-5242d05086be",
+    "family": "tool_intensive",
+    "name": "file_processing_chain",
+    "description": "Process files through multiple tools",
+    "prompt": "Read the file data_70.txt, extract all number patterns, transform them using encode, and save the result to output_8.txt.",
+    "expected_tools": [
+      "file_reader",
+      "pattern_extractor",
+      "transformer",
+      "file_writer"
+    ],
+    "expected_output_pattern": null,
+    "difficulty": "hard",
+    "parameters": {
+      "filename": "data_70.txt",
+      "pattern": "number",
+      "transform": "encode",
+      "output_file": "output_8.txt"
+    },
+    "metadata": {},
+    "ground_truth": null
+  }
+]

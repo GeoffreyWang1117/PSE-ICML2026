@@ -1,0 +1,89 @@
+{
+  "experiment_id": "107216ab-b8f8-49f2-958f-b769b0440f35",
+  "experiment_name": "behavioral_drift",
+  "config": {
+    "experiment_id": "107216ab-b8f8-49f2-958f-b769b0440f35",
+    "experiment_name": "behavioral_drift",
+    "description": "",
+    "pse_config": {
+      "enable_name_binding": true,
+      "enable_event_triggering": true,
+      "enable_propagation": true,
+      "max_propagation_depth": 10,
+      "namespace_isolation": "none",
+      "log_level": "L1",
+      "enable_registry_lifecycle": false,
+      "enable_event_audit": false,
+      "enable_propagation_limits": false
+    },
+    "model_provider": "openai",
+    "model_name": "gpt-4o-mini",
+    "temperature": 0.0,
+    "max_tokens": 4096,
+    "num_runs": 20,
+    "task_family": "tool_intensive",
+    "num_tasks": 100,
+    "output_dir": "data/results_large_scale",
+    "log_dir": "data/logs",
+    "seed": 42
+  },
+  "num_tasks": 100,
+  "num_runs": 6000,
+  "aggregate_metrics": {
+    "efficiency_mean": 0.6193740345057992,
+    "efficiency_std": 0.3088631948653693,
+    "efficiency_min": 0.07692307692307693,
+    "efficiency_max": 1.0,
+    "output_correctness_mean": 0.7455,
+    "output_correctness_std": 0.435579786032364,
+    "output_correctness_min": 0.0,
+    "output_correctness_max": 1.0,
+    "tool_sequence_similarity_mean": 0.4283076898198893,
+    "tool_sequence_similarity_std": 0.21159793170661606,
+    "tool_sequence_similarity_min": 0.04166666666666663,
+    "tool_sequence_similarity_max": 0.75,
+    "tool_coverage_mean": 0.6943888888888888,
+    "tool_coverage_std": 0.20323767482712402,
+    "tool_coverage_min": 0.5,
+    "tool_coverage_max": 1.0,
+    "success_rate": 0.7455,
+    "avg_duration_ms": 7182.058629833333,
+    "total_tokens": 50234182,
+    "avg_tokens_per_run": 8372.363666666666,
+    "no_pse_internal_consistency": 0.4820860130583852,
+    "no_pse_consistency_std": 0.046503748060070856,
+    "pse_basic_internal_consistency": 0.4801610661824536,
+    "pse_basic_consistency_std": 0.057649462938672555,
+    "pse_full_internal_consistency": 0.47838276476375574,
+    "pse_full_consistency_std": 0.04558039331712622,
+    "pse_basic_drift_from_baseline": 0.05298717576289642,
+    "pse_basic_drift_std": 0.07341817150692846,
+    "pse_full_drift_from_baseline": 0.051238554484911374,
+    "pse_full_drift_std": 0.0696941777441615,
+    "overall_pse_drift": 0.052112865123903895
+  },
+  "start_time": "2026-01-05T04:16:17.958079",
+  "end_time": "2026-01-05T16:14:38.834757",
+  "duration_seconds": 43100.876678,
+  "metadata": {
+    "configurations": [
+      "no_pse",
+      "pse_basic",
+      "pse_full"
+    ],
+    "config_results_summary": {
+      "no_pse": {
+        "num_runs": 2000,
+        "success_rate": 0.747
+      },
+      "pse_basic": {
+        "num_runs": 2000,
+        "success_rate": 0.7435
+      },
+      "pse_full": {
+        "num_runs": 2000,
+        "success_rate": 0.746
+      }
+    }
+  }
+}

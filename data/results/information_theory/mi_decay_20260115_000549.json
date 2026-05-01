@@ -1,0 +1,113 @@
+{
+  "experiment": "mutual_information_decay",
+  "model": "gpt-4o-mini",
+  "context_preview": "The Eiffel Tower is an iconic iron lattice tower located on the Champ de Mars in Paris, France. It was constructed from 1887 to 1889 as the entrance arch for the 1889 World's Fair....",
+  "timestamp": "2026-01-15T00:05:49.985576",
+  "results": [
+    {
+      "position": 0,
+      "context_length": 1,
+      "prediction_entropy": 1.245741484991828
+    },
+    {
+      "position": 1,
+      "context_length": 2,
+      "prediction_entropy": 0.4803264373355062
+    },
+    {
+      "position": 2,
+      "context_length": 3,
+      "prediction_entropy": 0.13048694584810186
+    },
+    {
+      "position": 3,
+      "context_length": 4,
+      "prediction_entropy": 1.6547327569337378
+    },
+    {
+      "position": 4,
+      "context_length": 5,
+      "prediction_entropy": 1.03276078684946
+    },
+    {
+      "position": 5,
+      "context_length": 6,
+      "prediction_entropy": 1.1659135337058966
+    },
+    {
+      "position": 6,
+      "context_length": 7,
+      "prediction_entropy": 0.7800696067422888
+    },
+    {
+      "position": 7,
+      "context_length": 8,
+      "prediction_entropy": 0.3371916853731399
+    },
+    {
+      "position": 8,
+      "context_length": 9,
+      "prediction_entropy": 1.0081993267701965
+    },
+    {
+      "position": 9,
+      "context_length": 10,
+      "prediction_entropy": 0.3769462783867553
+    },
+    {
+      "position": 10,
+      "context_length": 11,
+      "prediction_entropy": 0.01369730717281398
+    },
+    {
+      "position": 11,
+      "context_length": 12,
+      "prediction_entropy": 0.024043243132460906
+    },
+    {
+      "position": 12,
+      "context_length": 13,
+      "prediction_entropy": 0.2339066310831885
+    },
+    {
+      "position": 13,
+      "context_length": 14,
+      "prediction_entropy": 0.12797465584257545
+    },
+    {
+      "position": 14,
+      "context_length": 15,
+      "prediction_entropy": 0.019098442722332416
+    },
+    {
+      "position": 15,
+      "context_length": 16,
+      "prediction_entropy": 0.006642853838617009
+    },
+    {
+      "position": 16,
+      "context_length": 17,
+      "prediction_entropy": 0.006726118124348874
+    },
+    {
+      "position": 17,
+      "context_length": 18,
+      "prediction_entropy": 1.114345816172163
+    },
+    {
+      "position": 18,
+      "context_length": 19,
+      "prediction_entropy": 1.1070009335062134
+    },
+    {
+      "position": 19,
+      "context_length": 20,
+      "prediction_entropy": 0.396030805200084
+    }
+  ],
+  "analysis": {
+    "power_law_exponent": -0.9594902430759368,
+    "intercept": 0.5119656970295448,
+    "interpretation": "Moderate decay - consistent with L2M findings"
+  }
+}

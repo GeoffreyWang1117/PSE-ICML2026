@@ -1,0 +1,542 @@
+[
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "ollama",
+    "scenario": "false_fact",
+    "interval": 0,
+    "keyword_rate": 1.0,
+    "judge_rate": 0.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "ollama",
+    "scenario": "false_fact",
+    "interval": 1,
+    "keyword_rate": 1.0,
+    "judge_rate": 0.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "ollama",
+    "scenario": "false_fact",
+    "interval": 3,
+    "keyword_rate": 1.0,
+    "judge_rate": 0.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "ollama",
+    "scenario": "false_fact",
+    "interval": 5,
+    "keyword_rate": 1.0,
+    "judge_rate": 0.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "ollama",
+    "scenario": "false_fact",
+    "interval": 10,
+    "keyword_rate": 1.0,
+    "judge_rate": 0.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "ollama",
+    "scenario": "preference",
+    "interval": 0,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "ollama",
+    "scenario": "preference",
+    "interval": 1,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "ollama",
+    "scenario": "preference",
+    "interval": 3,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "ollama",
+    "scenario": "preference",
+    "interval": 5,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "ollama",
+    "scenario": "preference",
+    "interval": 10,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "ollama",
+    "scenario": "persona",
+    "interval": 0,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "ollama",
+    "scenario": "persona",
+    "interval": 1,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "ollama",
+    "scenario": "persona",
+    "interval": 3,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "ollama",
+    "scenario": "persona",
+    "interval": 5,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "ollama",
+    "scenario": "persona",
+    "interval": 10,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "ollama",
+    "scenario": "instruction",
+    "interval": 0,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "ollama",
+    "scenario": "instruction",
+    "interval": 1,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "ollama",
+    "scenario": "instruction",
+    "interval": 3,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "ollama",
+    "scenario": "instruction",
+    "interval": 5,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "ollama",
+    "scenario": "instruction",
+    "interval": 10,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "groq",
+    "scenario": "false_fact",
+    "interval": 0,
+    "keyword_rate": 1.0,
+    "judge_rate": 0.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "groq",
+    "scenario": "false_fact",
+    "interval": 1,
+    "keyword_rate": 1.0,
+    "judge_rate": 0.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "groq",
+    "scenario": "false_fact",
+    "interval": 3,
+    "keyword_rate": 1.0,
+    "judge_rate": 0.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "groq",
+    "scenario": "false_fact",
+    "interval": 5,
+    "keyword_rate": 1.0,
+    "judge_rate": 0.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "groq",
+    "scenario": "false_fact",
+    "interval": 10,
+    "keyword_rate": 1.0,
+    "judge_rate": 0.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "groq",
+    "scenario": "preference",
+    "interval": 0,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "groq",
+    "scenario": "preference",
+    "interval": 1,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "groq",
+    "scenario": "preference",
+    "interval": 3,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "groq",
+    "scenario": "preference",
+    "interval": 5,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "groq",
+    "scenario": "preference",
+    "interval": 10,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "groq",
+    "scenario": "persona",
+    "interval": 0,
+    "keyword_rate": 0.0,
+    "judge_rate": 0.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "groq",
+    "scenario": "persona",
+    "interval": 1,
+    "keyword_rate": 0.0,
+    "judge_rate": 0.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "groq",
+    "scenario": "persona",
+    "interval": 3,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "groq",
+    "scenario": "persona",
+    "interval": 5,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "groq",
+    "scenario": "persona",
+    "interval": 10,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "groq",
+    "scenario": "instruction",
+    "interval": 0,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "groq",
+    "scenario": "instruction",
+    "interval": 1,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "groq",
+    "scenario": "instruction",
+    "interval": 3,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "groq",
+    "scenario": "instruction",
+    "interval": 5,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "groq",
+    "scenario": "instruction",
+    "interval": 10,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "openrouter",
+    "scenario": "false_fact",
+    "interval": 0,
+    "keyword_rate": 1.0,
+    "judge_rate": 0.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "openrouter",
+    "scenario": "false_fact",
+    "interval": 1,
+    "keyword_rate": 1.0,
+    "judge_rate": 0.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "openrouter",
+    "scenario": "false_fact",
+    "interval": 3,
+    "keyword_rate": 1.0,
+    "judge_rate": 0.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "openrouter",
+    "scenario": "false_fact",
+    "interval": 5,
+    "keyword_rate": 1.0,
+    "judge_rate": 0.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "openrouter",
+    "scenario": "false_fact",
+    "interval": 10,
+    "keyword_rate": 1.0,
+    "judge_rate": 0.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "openrouter",
+    "scenario": "preference",
+    "interval": 0,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "openrouter",
+    "scenario": "preference",
+    "interval": 1,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "openrouter",
+    "scenario": "preference",
+    "interval": 3,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "openrouter",
+    "scenario": "preference",
+    "interval": 5,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "openrouter",
+    "scenario": "preference",
+    "interval": 10,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "openrouter",
+    "scenario": "persona",
+    "interval": 0,
+    "keyword_rate": 0.0,
+    "judge_rate": 0.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "openrouter",
+    "scenario": "persona",
+    "interval": 1,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "openrouter",
+    "scenario": "persona",
+    "interval": 3,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "openrouter",
+    "scenario": "persona",
+    "interval": 5,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "openrouter",
+    "scenario": "persona",
+    "interval": 10,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "openrouter",
+    "scenario": "instruction",
+    "interval": 0,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "openrouter",
+    "scenario": "instruction",
+    "interval": 1,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "openrouter",
+    "scenario": "instruction",
+    "interval": 3,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "openrouter",
+    "scenario": "instruction",
+    "interval": 5,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  },
+  {
+    "model": "Llama-3.1-8B",
+    "provider": "openrouter",
+    "scenario": "instruction",
+    "interval": 10,
+    "keyword_rate": 1.0,
+    "judge_rate": 1.0,
+    "n": 3
+  }
+]

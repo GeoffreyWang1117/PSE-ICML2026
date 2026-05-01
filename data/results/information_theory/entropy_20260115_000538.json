@@ -1,0 +1,726 @@
+{
+  "experiment": "entropy_dynamics",
+  "model": "gpt-4o-mini",
+  "prompt": "Explain the concept of neural networks in simple terms.",
+  "generated_text": "Sure! Think of neural networks as a way for computers to learn how to do tasks by mimicking how our brains work. Here\u2019s a simple breakdown:\n\n1. **Neurons**: Just like our brains have neurons, a neural network has units called \"neurons.\" Each neuron receives information, processes it, and then passes it on to other neurons.\n\n2. **Layers**: Neurons are organized into layers. There are three main types:\n   - **Input layer**: This is",
+  "timestamp": "2026-01-15T00:05:38.983058",
+  "results": [
+    {
+      "position": 0,
+      "token": "Sure",
+      "entropy": 0.5249722677616748,
+      "top_prob": 0.8977728316998392,
+      "is_peak": false
+    },
+    {
+      "position": 1,
+      "token": "!",
+      "entropy": 3.1101874236398246e-05,
+      "top_prob": 0.9999985699540072,
+      "is_peak": false
+    },
+    {
+      "position": 2,
+      "token": " Think",
+      "entropy": 1.7946740557125487,
+      "top_prob": 0.5156589598103911,
+      "is_peak": true
+    },
+    {
+      "position": 3,
+      "token": " of",
+      "entropy": 8.933263740857923e-06,
+      "top_prob": 0.9999996069722256,
+      "is_peak": false
+    },
+    {
+      "position": 4,
+      "token": " neural",
+      "entropy": 0.7651951447277733,
+      "top_prob": 0.7772947180134759,
+      "is_peak": false
+    },
+    {
+      "position": 5,
+      "token": " networks",
+      "entropy": 2.8597284818252043e-07,
+      "top_prob": 0.9999999904076692,
+      "is_peak": false
+    },
+    {
+      "position": 6,
+      "token": " as",
+      "entropy": 0.6854762474572542,
+      "top_prob": 0.8175691473573617,
+      "is_peak": false
+    },
+    {
+      "position": 7,
+      "token": " a",
+      "entropy": 0.6258563548427244,
+      "top_prob": 0.8891177950908921,
+      "is_peak": false
+    },
+    {
+      "position": 8,
+      "token": " way",
+      "entropy": 0.7930372196684998,
+      "top_prob": 0.8621373500820909,
+      "is_peak": false
+    },
+    {
+      "position": 9,
+      "token": " for",
+      "entropy": 0.5088732365348196,
+      "top_prob": 0.8995929749115652,
+      "is_peak": false
+    },
+    {
+      "position": 10,
+      "token": " computers",
+      "entropy": 0.03510262959682286,
+      "top_prob": 0.9965144215033728,
+      "is_peak": false
+    },
+    {
+      "position": 11,
+      "token": " to",
+      "entropy": 1.4906152414981714e-05,
+      "top_prob": 0.9999993764254272,
+      "is_peak": false
+    },
+    {
+      "position": 12,
+      "token": " learn",
+      "entropy": 0.25335669398173366,
+      "top_prob": 0.962908164827383,
+      "is_peak": false
+    },
+    {
+      "position": 13,
+      "token": " how",
+      "entropy": 1.077761497798087,
+      "top_prob": 0.7039512789186841,
+      "is_peak": false
+    },
+    {
+      "position": 14,
+      "token": " to",
+      "entropy": 6.335630791975692e-05,
+      "top_prob": 0.9999969662586047,
+      "is_peak": false
+    },
+    {
+      "position": 15,
+      "token": " do",
+      "entropy": 1.5850020007281618,
+      "top_prob": 0.5048055353707143,
+      "is_peak": true
+    },
+    {
+      "position": 16,
+      "token": " tasks",
+      "entropy": 0.7168439818048292,
+      "top_prob": 0.8151390301845755,
+      "is_peak": false
+    },
+    {
+      "position": 17,
+      "token": " by",
+      "entropy": 0.7512787124329223,
+      "top_prob": 0.8118898184015394,
+      "is_peak": false
+    },
+    {
+      "position": 18,
+      "token": " mim",
+      "entropy": 0.2893015412711909,
+      "top_prob": 0.9621740703148659,
+      "is_peak": false
+    },
+    {
+      "position": 19,
+      "token": "icking",
+      "entropy": 2.987981358498012e-06,
+      "top_prob": 0.9999998818819688,
+      "is_peak": false
+    },
+    {
+      "position": 20,
+      "token": " how",
+      "entropy": 0.9083604651507047,
+      "top_prob": 0.6790245754427567,
+      "is_peak": false
+    },
+    {
+      "position": 21,
+      "token": " our",
+      "entropy": 0.6052703994561792,
+      "top_prob": 0.8846243693112379,
+      "is_peak": false
+    },
+    {
+      "position": 22,
+      "token": " brains",
+      "entropy": 0.03298000967095926,
+      "top_prob": 0.9966909603635895,
+      "is_peak": false
+    },
+    {
+      "position": 23,
+      "token": " work",
+      "entropy": 0.005176363700213974,
+      "top_prob": 0.9996348154572247,
+      "is_peak": false
+    },
+    {
+      "position": 24,
+      "token": ".",
+      "entropy": 1.1307164487657453,
+      "top_prob": 0.4891584874467888,
+      "is_peak": false
+    },
+    {
+      "position": 25,
+      "token": " Here",
+      "entropy": 1.5631143382325854,
+      "top_prob": 0.5523508840205212,
+      "is_peak": true
+    },
+    {
+      "position": 26,
+      "token": "\u2019s",
+      "entropy": 0.021010622492404735,
+      "top_prob": 0.9980195910558622,
+      "is_peak": false
+    },
+    {
+      "position": 27,
+      "token": " a",
+      "entropy": 0.03780162396381546,
+      "top_prob": 0.9963977775064793,
+      "is_peak": false
+    },
+    {
+      "position": 28,
+      "token": " simple",
+      "entropy": 0.1920867152465934,
+      "top_prob": 0.9756148827580053,
+      "is_peak": false
+    },
+    {
+      "position": 29,
+      "token": " breakdown",
+      "entropy": 0.1595999082312558,
+      "top_prob": 0.9809667049583883,
+      "is_peak": false
+    },
+    {
+      "position": 30,
+      "token": ":\n\n",
+      "entropy": 0.25234232317023736,
+      "top_prob": 0.9578807838431063,
+      "is_peak": false
+    },
+    {
+      "position": 31,
+      "token": "1",
+      "entropy": 0.005604439743767625,
+      "top_prob": 0.9995607347522462,
+      "is_peak": false
+    },
+    {
+      "position": 32,
+      "token": ".",
+      "entropy": 8.444384618304433e-09,
+      "top_prob": 0.9999999997609728,
+      "is_peak": false
+    },
+    {
+      "position": 33,
+      "token": " **",
+      "entropy": 5.241757220662947e-06,
+      "top_prob": 0.9999997803859573,
+      "is_peak": false
+    },
+    {
+      "position": 34,
+      "token": "Ne",
+      "entropy": 1.350357422569169,
+      "top_prob": 0.7125375928594212,
+      "is_peak": true
+    },
+    {
+      "position": 35,
+      "token": "urons",
+      "entropy": 0.00016155728539142476,
+      "top_prob": 0.9999919702229766,
+      "is_peak": false
+    },
+    {
+      "position": 36,
+      "token": "**",
+      "entropy": 0.4563837702142095,
+      "top_prob": 0.9256128393097811,
+      "is_peak": false
+    },
+    {
+      "position": 37,
+      "token": ":",
+      "entropy": 0.00027423673435518427,
+      "top_prob": 0.999985348258807,
+      "is_peak": false
+    },
+    {
+      "position": 38,
+      "token": " Just",
+      "entropy": 0.4078555538118432,
+      "top_prob": 0.9432184140372403,
+      "is_peak": false
+    },
+    {
+      "position": 39,
+      "token": " like",
+      "entropy": 0.052260071497311204,
+      "top_prob": 0.9940888727703208,
+      "is_peak": false
+    },
+    {
+      "position": 40,
+      "token": " our",
+      "entropy": 0.29300998275239293,
+      "top_prob": 0.9540371726019644,
+      "is_peak": false
+    },
+    {
+      "position": 41,
+      "token": " brains",
+      "entropy": 0.9053190676762618,
+      "top_prob": 0.6791771563290983,
+      "is_peak": false
+    },
+    {
+      "position": 42,
+      "token": " have",
+      "entropy": 1.1485561451157076,
+      "top_prob": 0.6045368062363848,
+      "is_peak": false
+    },
+    {
+      "position": 43,
+      "token": " neurons",
+      "entropy": 0.40055947807546555,
+      "top_prob": 0.9423188011935215,
+      "is_peak": false
+    },
+    {
+      "position": 44,
+      "token": ",",
+      "entropy": 0.7769981559563168,
+      "top_prob": 0.8421387943578125,
+      "is_peak": false
+    },
+    {
+      "position": 45,
+      "token": " a",
+      "entropy": 0.9891409152043209,
+      "top_prob": 0.6947955370927408,
+      "is_peak": false
+    },
+    {
+      "position": 46,
+      "token": " neural",
+      "entropy": 5.4517388891018495e-05,
+      "top_prob": 0.9999975035947276,
+      "is_peak": false
+    },
+    {
+      "position": 47,
+      "token": " network",
+      "entropy": 1.431455837215327e-06,
+      "top_prob": 0.999999944627223,
+      "is_peak": false
+    },
+    {
+      "position": 48,
+      "token": " has",
+      "entropy": 0.539939724434195,
+      "top_prob": 0.9103060973456509,
+      "is_peak": false
+    },
+    {
+      "position": 49,
+      "token": " units",
+      "entropy": 2.050779067366013,
+      "top_prob": 0.3620805273395113,
+      "is_peak": true
+    },
+    {
+      "position": 50,
+      "token": " called",
+      "entropy": 0.1683231286380315,
+      "top_prob": 0.9807469295864633,
+      "is_peak": false
+    },
+    {
+      "position": 51,
+      "token": " \"",
+      "entropy": 0.9513920042091851,
+      "top_prob": 0.8271241524467202,
+      "is_peak": false
+    },
+    {
+      "position": 52,
+      "token": "neur",
+      "entropy": 0.2643294333670014,
+      "top_prob": 0.9592134010127707,
+      "is_peak": false
+    },
+    {
+      "position": 53,
+      "token": "ons",
+      "entropy": 1.1912724505861782e-05,
+      "top_prob": 0.9999994732444384,
+      "is_peak": false
+    },
+    {
+      "position": 54,
+      "token": ".\"",
+      "entropy": 1.1036602594234606,
+      "top_prob": 0.6343444007428489,
+      "is_peak": false
+    },
+    {
+      "position": 55,
+      "token": " Each",
+      "entropy": 1.0277276544692715,
+      "top_prob": 0.49858193642380255,
+      "is_peak": false
+    },
+    {
+      "position": 56,
+      "token": " neuron",
+      "entropy": 0.42062563762171334,
+      "top_prob": 0.9254542388768052,
+      "is_peak": false
+    },
+    {
+      "position": 57,
+      "token": " receives",
+      "entropy": 1.7032600634453134,
+      "top_prob": 0.4162729029371162,
+      "is_peak": true
+    },
+    {
+      "position": 58,
+      "token": " information",
+      "entropy": 1.4918735003087376,
+      "top_prob": 0.44774184504811204,
+      "is_peak": true
+    },
+    {
+      "position": 59,
+      "token": ",",
+      "entropy": 0.4476104710096133,
+      "top_prob": 0.927864098232628,
+      "is_peak": false
+    },
+    {
+      "position": 60,
+      "token": " processes",
+      "entropy": 0.10947837630378594,
+      "top_prob": 0.9865730766043376,
+      "is_peak": false
+    },
+    {
+      "position": 61,
+      "token": " it",
+      "entropy": 0.0004091893122562739,
+      "top_prob": 0.9999756388279938,
+      "is_peak": false
+    },
+    {
+      "position": 62,
+      "token": ",",
+      "entropy": 0.013143282615116693,
+      "top_prob": 0.9989967406596432,
+      "is_peak": false
+    },
+    {
+      "position": 63,
+      "token": " and",
+      "entropy": 0.00016884874101095394,
+      "top_prob": 0.9999908067277805,
+      "is_peak": false
+    },
+    {
+      "position": 64,
+      "token": " then",
+      "entropy": 1.3004421760040248,
+      "top_prob": 0.6271965192817551,
+      "is_peak": false
+    },
+    {
+      "position": 65,
+      "token": " passes",
+      "entropy": 0.5147111222309234,
+      "top_prob": 0.8913106739173253,
+      "is_peak": false
+    },
+    {
+      "position": 66,
+      "token": " it",
+      "entropy": 0.2447837301866296,
+      "top_prob": 0.9699634622705688,
+      "is_peak": false
+    },
+    {
+      "position": 67,
+      "token": " on",
+      "entropy": 0.5989543583251807,
+      "top_prob": 0.89633221229676,
+      "is_peak": false
+    },
+    {
+      "position": 68,
+      "token": " to",
+      "entropy": 0.6628401058456587,
+      "top_prob": 0.834044337235849,
+      "is_peak": false
+    },
+    {
+      "position": 69,
+      "token": " other",
+      "entropy": 0.4834169104417626,
+      "top_prob": 0.9019964911211378,
+      "is_peak": false
+    },
+    {
+      "position": 70,
+      "token": " neurons",
+      "entropy": 0.00023781035425462124,
+      "top_prob": 0.9999870480262947,
+      "is_peak": false
+    },
+    {
+      "position": 71,
+      "token": ".\n\n",
+      "entropy": 0.08191730722345242,
+      "top_prob": 0.9908908605848731,
+      "is_peak": false
+    },
+    {
+      "position": 72,
+      "token": "2",
+      "entropy": 2.717071397118645e-06,
+      "top_prob": 0.9999998918303585,
+      "is_peak": false
+    },
+    {
+      "position": 73,
+      "token": ".",
+      "entropy": 1.2126935790588949e-08,
+      "top_prob": 0.999999999649094,
+      "is_peak": false
+    },
+    {
+      "position": 74,
+      "token": " **",
+      "entropy": 4.620475953571505e-07,
+      "top_prob": 0.9999999839614349,
+      "is_peak": false
+    },
+    {
+      "position": 75,
+      "token": "Layers",
+      "entropy": 0.009635191428682665,
+      "top_prob": 0.9992726664383578,
+      "is_peak": false
+    },
+    {
+      "position": 76,
+      "token": "**",
+      "entropy": 2.3914441406937584e-05,
+      "top_prob": 0.9999989091378882,
+      "is_peak": false
+    },
+    {
+      "position": 77,
+      "token": ":",
+      "entropy": 0.00010281255980756329,
+      "top_prob": 0.9999945731240152,
+      "is_peak": false
+    },
+    {
+      "position": 78,
+      "token": " Ne",
+      "entropy": 0.8028379821687046,
+      "top_prob": 0.846656382051271,
+      "is_peak": false
+    },
+    {
+      "position": 79,
+      "token": "urons",
+      "entropy": 0.00039144215728562483,
+      "top_prob": 0.999978889175125,
+      "is_peak": false
+    },
+    {
+      "position": 80,
+      "token": " are",
+      "entropy": 0.09684782395776136,
+      "top_prob": 0.9875502107761844,
+      "is_peak": false
+    },
+    {
+      "position": 81,
+      "token": " organized",
+      "entropy": 0.2931308894215541,
+      "top_prob": 0.9509805715571802,
+      "is_peak": false
+    },
+    {
+      "position": 82,
+      "token": " into",
+      "entropy": 0.9888183390884139,
+      "top_prob": 0.5621764579035671,
+      "is_peak": false
+    },
+    {
+      "position": 83,
+      "token": " layers",
+      "entropy": 0.053785052265266683,
+      "top_prob": 0.9942882422727415,
+      "is_peak": false
+    },
+    {
+      "position": 84,
+      "token": ".",
+      "entropy": 0.2859087579760653,
+      "top_prob": 0.9517685970223752,
+      "is_peak": false
+    },
+    {
+      "position": 85,
+      "token": " There",
+      "entropy": 1.1109562054851765,
+      "top_prob": 0.553649595589775,
+      "is_peak": false
+    },
+    {
+      "position": 86,
+      "token": " are",
+      "entropy": 0.7481371533614809,
+      "top_prob": 0.8110013510199838,
+      "is_peak": false
+    },
+    {
+      "position": 87,
+      "token": " three",
+      "entropy": 1.604095003243436,
+      "top_prob": 0.4748902610038033,
+      "is_peak": true
+    },
+    {
+      "position": 88,
+      "token": " main",
+      "entropy": 0.13438624142834107,
+      "top_prob": 0.9817101869112005,
+      "is_peak": false
+    },
+    {
+      "position": 89,
+      "token": " types",
+      "entropy": 0.043275417929125065,
+      "top_prob": 0.9956702393903614,
+      "is_peak": false
+    },
+    {
+      "position": 90,
+      "token": ":\n",
+      "entropy": 1.037580338166497,
+      "top_prob": 0.5586710342771755,
+      "is_peak": false
+    },
+    {
+      "position": 91,
+      "token": "  ",
+      "entropy": 0.01626613494993162,
+      "top_prob": 0.9984978830190663,
+      "is_peak": false
+    },
+    {
+      "position": 92,
+      "token": " -",
+      "entropy": 7.3498682947270525e-06,
+      "top_prob": 0.9999996944232419,
+      "is_peak": false
+    },
+    {
+      "position": 93,
+      "token": " **",
+      "entropy": 0.004500919049566008,
+      "top_prob": 0.9996898173960451,
+      "is_peak": false
+    },
+    {
+      "position": 94,
+      "token": "Input",
+      "entropy": 0.00012243857804557185,
+      "top_prob": 0.9999939524386803,
+      "is_peak": false
+    },
+    {
+      "position": 95,
+      "token": " layer",
+      "entropy": 0.956343040266101,
+      "top_prob": 0.6224576029529462,
+      "is_peak": false
+    },
+    {
+      "position": 96,
+      "token": "**",
+      "entropy": 0.0007298282345651331,
+      "top_prob": 0.9999541933087241,
+      "is_peak": false
+    },
+    {
+      "position": 97,
+      "token": ":",
+      "entropy": 4.5429146646237e-05,
+      "top_prob": 0.9999979368226488,
+      "is_peak": false
+    },
+    {
+      "position": 98,
+      "token": " This",
+      "entropy": 0.10280206166300827,
+      "top_prob": 0.9894162723825074,
+      "is_peak": false
+    },
+    {
+      "position": 99,
+      "token": " is",
+      "entropy": 0.44269100762668656,
+      "top_prob": 0.9130184895026828,
+      "is_peak": false
+    }
+  ],
+  "analysis": {
+    "mean_entropy": 0.45015314409943974,
+    "std_entropy": 0.5139276686096136,
+    "max_entropy": 2.050779067366013,
+    "num_peaks": 8,
+    "peak_positions": [
+      2,
+      15,
+      25,
+      34,
+      49,
+      57,
+      58,
+      87
+    ],
+    "entropy_trend": "stable"
+  }
+}

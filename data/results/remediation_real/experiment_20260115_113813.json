@@ -1,0 +1,84 @@
+{
+  "experiment": "pse_remediation_real",
+  "timestamp": "2026-01-15T11:38:13.316441",
+  "config": {
+    "model": "qwen2.5-coder:7b",
+    "num_trials": 3,
+    "num_steps": 10,
+    "apply_every": 1,
+    "conditions": [
+      "B0",
+      "B1",
+      "B2_500",
+      "M1_0.3",
+      "M2_0.5",
+      "M3_5",
+      "M4_Hybrid"
+    ]
+  },
+  "analysis": {
+    "B0": {
+      "n_trials": 9,
+      "avg_drift_mean": 0.10112075739436681,
+      "avg_drift_std": 0.05774037927400648,
+      "final_drift_mean": 0.12013870477676392,
+      "final_drift_std": 0.06365212520056715,
+      "max_drift_mean": 0.13396936655044556,
+      "drift_reduction_vs_B0": 0.0
+    },
+    "B1": {
+      "n_trials": 9,
+      "avg_drift_mean": 0.06739240090052286,
+      "avg_drift_std": 0.021181103632303373,
+      "final_drift_mean": 0.10101586580276489,
+      "final_drift_std": 0.07228793237732782,
+      "max_drift_mean": 0.12914505932066175,
+      "drift_reduction_vs_B0": 0.33354533097793904
+    },
+    "B2_500": {
+      "n_trials": 9,
+      "avg_drift_mean": 0.0895765569474962,
+      "avg_drift_std": 0.05130575872376029,
+      "final_drift_mean": 0.12174498372607762,
+      "final_drift_std": 0.08844632761805311,
+      "max_drift_mean": 0.13813950618108115,
+      "drift_reduction_vs_B0": 0.114162519588819
+    },
+    "M1_0.3": {
+      "n_trials": 9,
+      "avg_drift_mean": 0.0581171280807919,
+      "avg_drift_std": 0.025253786691816958,
+      "final_drift_mean": 0.06357828776041667,
+      "final_drift_std": 0.037759233291280274,
+      "max_drift_mean": 0.11452765597237481,
+      "drift_reduction_vs_B0": 0.42527004763089854
+    },
+    "M2_0.5": {
+      "n_trials": 9,
+      "avg_drift_mean": 0.10043303767840069,
+      "avg_drift_std": 0.06414129280869936,
+      "final_drift_mean": 0.11851373645994398,
+      "final_drift_std": 0.08163135580348821,
+      "max_drift_mean": 0.12536519765853882,
+      "drift_reduction_vs_B0": 0.0068009747324581865
+    },
+    "M3_5": {
+      "n_trials": 9,
+      "avg_drift_mean": 0.0767632351981269,
+      "avg_drift_std": 0.036421623505052673,
+      "final_drift_mean": 0.07660456498463948,
+      "final_drift_std": 0.040402196740707316,
+      "max_drift_mean": 0.12786648008558485,
+      "drift_reduction_vs_B0": 0.24087559096542926
+    },
+    "M4_Hybrid": {
+      "n_trials": 9,
+      "avg_drift_mean": 0.05341863301065233,
+      "avg_drift_std": 0.021463529532732905,
+      "final_drift_mean": 0.060797307226392955,
+      "final_drift_std": 0.0429864126189895,
+      "max_drift_mean": 0.09005108806822035,
+      "drift_reduction_vs_B0": 0.4717342473778964
+    }
+  }
+}

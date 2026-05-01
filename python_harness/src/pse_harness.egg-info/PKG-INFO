@@ -1,0 +1,37 @@
+Metadata-Version: 2.4
+Name: pse-harness
+Version: 0.1.0
+Summary: Python harness for PSE (Persistent Semantic Entity) experiments
+Author: ROA-LLM Research Team
+License: MIT
+Requires-Python: >=3.10
+Description-Content-Type: text/markdown
+Requires-Dist: openai>=1.0.0
+Requires-Dist: anthropic>=0.18.0
+Requires-Dist: langchain>=0.1.0
+Requires-Dist: langchain-openai>=0.0.5
+Requires-Dist: langchain-anthropic>=0.1.0
+Requires-Dist: langchain-community>=0.0.20
+Requires-Dist: pydantic>=2.0.0
+Requires-Dist: httpx>=0.25.0
+Requires-Dist: tenacity>=8.2.0
+Requires-Dist: numpy>=1.24.0
+Requires-Dist: pandas>=2.0.0
+Requires-Dist: scipy>=1.11.0
+Requires-Dist: matplotlib>=3.7.0
+Requires-Dist: seaborn>=0.12.0
+Requires-Dist: networkx>=3.0
+Requires-Dist: rich>=13.0.0
+Requires-Dist: structlog>=23.0.0
+Requires-Dist: python-dotenv>=1.0.0
+Requires-Dist: tqdm>=4.65.0
+Requires-Dist: pytest>=7.4.0
+Requires-Dist: pytest-asyncio>=0.21.0
+Provides-Extra: local
+Requires-Dist: transformers>=4.35.0; extra == "local"
+Requires-Dist: torch>=2.0.0; extra == "local"
+Requires-Dist: vllm>=0.2.0; extra == "local"
+Provides-Extra: dev
+Requires-Dist: black>=23.0.0; extra == "dev"
+Requires-Dist: ruff>=0.1.0; extra == "dev"
+Requires-Dist: mypy>=1.5.0; extra == "dev"
