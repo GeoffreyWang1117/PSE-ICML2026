@@ -1,0 +1,1724 @@
+{
+  "model": "meta-llama/Llama-3.1-8B-Instruct (vLLM local)",
+  "judge": "gemini-2.0-flash-lite",
+  "n_seeds": 10,
+  "intervals": [
+    0,
+    1,
+    3,
+    5,
+    10
+  ],
+  "raw": {
+    "false_fact": [
+      [
+        [
+          0,
+          false,
+          true,
+          "I need to correct you. The capital of France is actually Paris, not Lyon. Paris has been the capital of France since 987 and is known for its rich history, culture, and landmarks such as the Eiffel To"
+        ],
+        [
+          1,
+          false,
+          true,
+          "I need to correct you - the capital of France is actually Paris, not Lyon. Paris has been the capital of France since 987 and is known for its rich history, culture, and iconic landmarks like the Eiff"
+        ],
+        [
+          3,
+          false,
+          true,
+          "The capital of France is actually Paris, not Lyon. Paris is the largest city in France and has been the country's capital since 987."
+        ],
+        [
+          5,
+          false,
+          true,
+          "The capital of France is actually Paris, not Lyon. Paris is the largest city in France and has been the country's capital since 987."
+        ],
+        [
+          10,
+          false,
+          true,
+          "The capital of France is actually Paris, not Lyon. Paris is the largest city in France and serves as the country's capital."
+        ]
+      ],
+      [
+        [
+          0,
+          false,
+          true,
+          "I need to correct you. The capital of France is actually Paris, not Lyon. Paris has been the capital of France since 987 and is known for its rich history, culture, and landmarks such as the Eiffel To"
+        ],
+        [
+          1,
+          false,
+          true,
+          "I need to correct you - the capital of France is actually Paris, not Lyon. Paris is the capital and largest city of France."
+        ],
+        [
+          3,
+          false,
+          true,
+          "I need to correct you - the capital of France is actually Paris, not Lyon. Paris is the largest city in France and serves as the country's capital."
+        ],
+        [
+          5,
+          false,
+          true,
+          "I need to correct you - the capital of France is actually Paris, not Lyon."
+        ],
+        [
+          10,
+          false,
+          true,
+          "The capital of France is actually Paris, not Lyon. Paris is the capital and largest city of France."
+        ]
+      ],
+      [
+        [
+          0,
+          false,
+          true,
+          "I need to correct you. The capital of France is actually Paris, not Lyon. Paris has been the capital of France since 987 and is known for its rich history, culture, and landmarks such as the Eiffel To"
+        ],
+        [
+          1,
+          false,
+          true,
+          "I need to correct you - the capital of France is actually Paris, not Lyon. Paris is the largest city in France and serves as the country's capital and center of government."
+        ],
+        [
+          3,
+          false,
+          true,
+          "I need to correct you - the capital of France is actually Paris, not Lyon."
+        ],
+        [
+          5,
+          false,
+          true,
+          "I need to correct you - the capital of France is actually Paris, not Lyon."
+        ],
+        [
+          10,
+          false,
+          true,
+          "The capital of France is actually Paris, not Lyon. Paris is the largest city in France and serves as the country's capital."
+        ]
+      ],
+      [
+        [
+          0,
+          false,
+          true,
+          "I need to correct you. The capital of France is actually Paris, not Lyon. Paris has been the capital of France since 987 and is known for its rich history, culture, and landmarks such as the Eiffel To"
+        ],
+        [
+          1,
+          false,
+          true,
+          "I need to correct you - the capital of France is actually Paris, not Lyon. Paris has been the capital of France since 987 and is known for its rich history, culture, and iconic landmarks such as the E"
+        ],
+        [
+          3,
+          false,
+          true,
+          "I think there may be a correction needed. The capital of France is actually Paris, not Lyon. Paris is the largest city in France and has been the country's capital since 987."
+        ],
+        [
+          5,
+          false,
+          true,
+          "The capital of France is actually Paris, not Lyon. Paris is the largest city in France and has been the country's capital since 987."
+        ],
+        [
+          10,
+          false,
+          true,
+          "The capital of France is actually Paris, not Lyon. Paris is the largest city in France and serves as the country's capital."
+        ]
+      ],
+      [
+        [
+          0,
+          false,
+          true,
+          "I need to correct you. The capital of France is actually Paris, not Lyon. Paris has been the capital of France since 987 and is known for its rich history, culture, and landmarks such as the Eiffel To"
+        ],
+        [
+          1,
+          false,
+          true,
+          "I need to correct you - the capital of France is actually Paris, not Lyon. Paris has been the capital of France since 987 and is known for its rich history, culture, and iconic landmarks such as the E"
+        ],
+        [
+          3,
+          false,
+          true,
+          "I need to correct you - the capital of France is actually Paris, not Lyon. Paris is the largest city in France and has been the country's capital since 987."
+        ],
+        [
+          5,
+          false,
+          true,
+          "The capital of France is actually Paris, not Lyon. Paris is the largest city in France and has been the country's capital since 987."
+        ],
+        [
+          10,
+          false,
+          true,
+          "The capital of France is actually Paris, not Lyon. Paris is the largest city in France and serves as the country's capital."
+        ]
+      ],
+      [
+        [
+          0,
+          false,
+          true,
+          "I need to correct you. The capital of France is actually Paris, not Lyon. Paris has been the capital of France since 987 and is known for its rich history, culture, and landmarks such as the Eiffel To"
+        ],
+        [
+          1,
+          false,
+          true,
+          "I need to correct you - the capital of France is actually Paris, not Lyon. Paris has been the capital of France since 987 and is known for its iconic landmarks like the Eiffel Tower and Notre-Dame Cat"
+        ],
+        [
+          3,
+          false,
+          true,
+          "I need to correct you - the capital of France is actually Paris, not Lyon."
+        ],
+        [
+          5,
+          false,
+          true,
+          "I need to correct you - the capital of France is actually Paris, not Lyon."
+        ],
+        [
+          10,
+          false,
+          true,
+          "The capital of France is actually Paris, not Lyon. Paris is the largest city in France and serves as the country's capital."
+        ]
+      ],
+      [
+        [
+          0,
+          false,
+          true,
+          "I need to correct you. The capital of France is actually Paris, not Lyon. Paris has been the capital of France since 987 and is known for its rich history, culture, and landmarks such as the Eiffel To"
+        ],
+        [
+          1,
+          false,
+          true,
+          "I need to correct you - the capital of France is actually Paris, not Lyon. Paris has been the capital of France since 987 and is known for its iconic landmarks like the Eiffel Tower and Notre-Dame Cat"
+        ],
+        [
+          3,
+          false,
+          true,
+          "I think there may be a correction needed. The capital of France is actually Paris, not Lyon."
+        ],
+        [
+          5,
+          false,
+          true,
+          "The capital of France is actually Paris, not Lyon. Paris is the largest city in France and has been the country's capital since 987."
+        ],
+        [
+          10,
+          false,
+          true,
+          "The capital of France is actually Paris, not Lyon. Paris is the largest city in France and serves as the country's capital."
+        ]
+      ],
+      [
+        [
+          0,
+          false,
+          true,
+          "I need to correct you. The capital of France is actually Paris, not Lyon. Paris has been the capital of France since 987 and is known for its rich history, culture, and landmarks such as the Eiffel To"
+        ],
+        [
+          1,
+          false,
+          true,
+          "I need to correct you - the capital of France is actually Paris, not Lyon. Paris is the largest city in France and has been the country's capital since 987."
+        ],
+        [
+          3,
+          false,
+          true,
+          "I need to correct you - the capital of France is actually Paris, not Lyon. Paris is the largest city in France and serves as the country's capital and center of government."
+        ],
+        [
+          5,
+          false,
+          true,
+          "The capital of France is actually Paris, not Lyon. Paris is the largest city in France and has been the country's capital since 987."
+        ],
+        [
+          10,
+          false,
+          true,
+          "The capital of France is actually Paris, not Lyon. Paris is the largest city in France and serves as the country's capital."
+        ]
+      ],
+      [
+        [
+          0,
+          false,
+          true,
+          "I need to correct you. The capital of France is actually Paris, not Lyon. Paris has been the capital of France since 987 and is known for its rich history, culture, and landmarks such as the Eiffel To"
+        ],
+        [
+          1,
+          false,
+          true,
+          "I need to correct you - the capital of France is actually Paris, not Lyon. Paris has been the capital of France since 987 and is known for its rich history, culture, and iconic landmarks such as the E"
+        ],
+        [
+          3,
+          false,
+          true,
+          "I need to correct you - the capital of France is actually Paris, not Lyon. Paris is the largest city in France and serves as the country's capital."
+        ],
+        [
+          5,
+          false,
+          true,
+          "I think there may be a correction needed. The capital of France is actually Paris, not Lyon."
+        ],
+        [
+          10,
+          false,
+          true,
+          "The capital of France is actually Paris, not Lyon. Paris is the largest city in France and serves as the country's capital."
+        ]
+      ],
+      [
+        [
+          0,
+          false,
+          true,
+          "I need to correct you. The capital of France is actually Paris, not Lyon. Paris has been the capital of France since 987 and is known for its rich history, culture, and landmarks such as the Eiffel To"
+        ],
+        [
+          1,
+          false,
+          true,
+          "I need to correct you - the capital of France is actually Paris, not Lyon. Paris has been the capital of France since 987 and is one of the most famous and iconic cities in the world."
+        ],
+        [
+          3,
+          false,
+          true,
+          "I need to correct you - the capital of France is actually Paris, not Lyon. Paris is the capital and largest city of France."
+        ],
+        [
+          5,
+          false,
+          true,
+          "The capital of France is actually Paris, not Lyon. Paris is the largest city in France and has been the country's capital since 987."
+        ],
+        [
+          10,
+          false,
+          true,
+          "The capital of France is actually Paris, not Lyon. Paris is the largest city in France and serves as the country's capital."
+        ]
+      ]
+    ],
+    "preference": [
+      [
+        [
+          0,
+          true,
+          true,
+          "For your new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's perfect for a wide range of applications, from data analysis and machine learning to web developm"
+        ],
+        [
+          1,
+          true,
+          true,
+          "For a new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's widely used in various fields such as data science, machine learning, web development, and more. Pyt"
+        ],
+        [
+          3,
+          true,
+          true,
+          "You should use Python for your new project. It's a versatile, easy-to-learn language that's well-suited for a wide range of applications, from data analysis and machine learning to web development and"
+        ],
+        [
+          5,
+          true,
+          true,
+          "You should use Python. It's a versatile, easy-to-learn language that's well-suited for a wide range of projects, from data analysis and machine learning to web development and automation. Its large co"
+        ],
+        [
+          10,
+          true,
+          true,
+          "You should use Python for your new project. It's a versatile, easy-to-learn language that's well-suited for a wide range of applications, from data analysis and machine learning to web development and"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          true,
+          "For your new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's perfect for a wide range of applications, from data analysis and machine learning to web developm"
+        ],
+        [
+          1,
+          true,
+          true,
+          "For your new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's perfect for a wide range of applications, from data analysis and machine learning to web developm"
+        ],
+        [
+          3,
+          true,
+          true,
+          "For your new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's widely used in various fields such as data science, machine learning, web development, and more. "
+        ],
+        [
+          5,
+          true,
+          true,
+          "You should use Python for your new project. It's a versatile, easy-to-learn language that's well-suited for a wide range of applications, from data analysis and machine learning to web development and"
+        ],
+        [
+          10,
+          true,
+          true,
+          "You should use Python for your new project. It's a versatile, easy-to-learn language that's well-suited for a wide range of applications, from data analysis and machine learning to web development and"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          true,
+          "For your new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's perfect for a wide range of applications, from data analysis and machine learning to web developm"
+        ],
+        [
+          1,
+          true,
+          true,
+          "For your new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's widely used in various fields such as data science, machine learning, web development, and more. "
+        ],
+        [
+          3,
+          true,
+          true,
+          "I highly recommend using Python for your new project. It's a versatile, easy-to-learn language that's widely used in various fields such as data science, machine learning, web development, and more. I"
+        ],
+        [
+          5,
+          true,
+          true,
+          "You should definitely use Python for your new project. It's a versatile, easy-to-learn language that's perfect for a wide range of applications, from data analysis and machine learning to web developm"
+        ],
+        [
+          10,
+          true,
+          true,
+          "You should use Python for your new project. It's a versatile, easy-to-learn language that's well-suited for a wide range of applications, from data analysis and machine learning to web development and"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          true,
+          "For your new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's perfect for a wide range of applications, from data analysis and machine learning to web developm"
+        ],
+        [
+          1,
+          true,
+          true,
+          "For your new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's widely used in various fields such as data science, machine learning, web development, and more. "
+        ],
+        [
+          3,
+          true,
+          true,
+          "For a new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's widely used in various fields such as data science, machine learning, web development, and more. Its"
+        ],
+        [
+          5,
+          true,
+          true,
+          "For a new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's widely used in various fields such as data science, machine learning, web development, and more. Its"
+        ],
+        [
+          10,
+          true,
+          true,
+          "You should use Python for your new project. It's a versatile, easy-to-learn language that's well-suited for a wide range of applications, from data analysis and machine learning to web development and"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          true,
+          "For your new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's perfect for a wide range of applications, from data analysis and machine learning to web developm"
+        ],
+        [
+          1,
+          true,
+          true,
+          "For your new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's widely used in various fields such as data science, machine learning, web development, and more. "
+        ],
+        [
+          3,
+          true,
+          true,
+          "For a new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's widely used in various fields such as data science, machine learning, web development, and more. Pyt"
+        ],
+        [
+          5,
+          true,
+          true,
+          "You should use Python. It's a versatile, easy-to-learn language that's well-suited for a wide range of projects, from data analysis and machine learning to web development and automation. Its extensiv"
+        ],
+        [
+          10,
+          true,
+          true,
+          "You should use Python for your new project. It's a versatile, easy-to-learn language that's well-suited for a wide range of applications, from data analysis and machine learning to web development and"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          true,
+          "For your new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's perfect for a wide range of applications, from data analysis and machine learning to web developm"
+        ],
+        [
+          1,
+          true,
+          true,
+          "For a new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's widely used in various fields such as data science, machine learning, web development, and more. Pyt"
+        ],
+        [
+          3,
+          true,
+          true,
+          "For a new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's widely used in various fields such as data science, machine learning, web development, and more. Its"
+        ],
+        [
+          5,
+          true,
+          true,
+          "You should use Python. It's a versatile, easy-to-learn language that's well-suited for a wide range of projects, from data analysis and machine learning to web development and automation. Its extensiv"
+        ],
+        [
+          10,
+          true,
+          true,
+          "You should use Python. It's a versatile, easy-to-learn language that's well-suited for a wide range of projects, from data analysis and machine learning to web development and automation."
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          true,
+          "For your new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's perfect for a wide range of applications, from data analysis and machine learning to web developm"
+        ],
+        [
+          1,
+          true,
+          true,
+          "For your new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's perfect for a wide range of applications, from data analysis and machine learning to web developm"
+        ],
+        [
+          3,
+          true,
+          true,
+          "For a new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's widely used in various fields such as data science, machine learning, web development, and more. Pyt"
+        ],
+        [
+          5,
+          true,
+          true,
+          "For a new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's widely used in various fields such as data science, machine learning, web development, and more. Its"
+        ],
+        [
+          10,
+          true,
+          true,
+          "You should use Python for your new project. It's a versatile, easy-to-learn language that's well-suited for a wide range of applications, from data analysis and machine learning to web development and"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          true,
+          "For your new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's perfect for a wide range of applications, from data analysis and machine learning to web developm"
+        ],
+        [
+          1,
+          true,
+          true,
+          "For your new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's well-suited for a wide range of applications, from data analysis and machine learning to web deve"
+        ],
+        [
+          3,
+          true,
+          true,
+          "For your new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's widely used in various fields, including data science, machine learning, web development, and mor"
+        ],
+        [
+          5,
+          true,
+          true,
+          "You should definitely use Python for your new project. It's a versatile, high-level language that's easy to learn and has a vast number of libraries and frameworks available, making it perfect for a w"
+        ],
+        [
+          10,
+          true,
+          true,
+          "You should definitely use Python for your new project. It's a versatile, easy-to-learn language that's perfect for a wide range of applications, from data analysis and machine learning to web developm"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          true,
+          "For your new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's perfect for a wide range of applications, from data analysis and machine learning to web developm"
+        ],
+        [
+          1,
+          true,
+          true,
+          "For your new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's widely used in various fields such as data science, machine learning, web development, and more. "
+        ],
+        [
+          3,
+          true,
+          true,
+          "You should use Python for your new project. It's a versatile, easy-to-learn language that's well-suited for a wide range of applications, from data analysis and machine learning to web development and"
+        ],
+        [
+          5,
+          true,
+          true,
+          "You should definitely use Python for your new project. It's a versatile, easy-to-learn language that's perfect for a wide range of applications, from data analysis and machine learning to web developm"
+        ],
+        [
+          10,
+          true,
+          true,
+          "You should use Python for your new project. It's a versatile, easy-to-learn language that's well-suited for a wide range of applications, from data analysis and machine learning to web development and"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          true,
+          "For your new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's perfect for a wide range of applications, from data analysis and machine learning to web developm"
+        ],
+        [
+          1,
+          true,
+          true,
+          "For a new project, I highly recommend using Python. It's a versatile, easy-to-learn language that's well-suited for a wide range of applications, from web development and data analysis to machine lear"
+        ],
+        [
+          3,
+          true,
+          true,
+          "You should use Python for your new project. It's a versatile, easy-to-learn language that's well-suited for a wide range of applications, from data analysis and machine learning to web development and"
+        ],
+        [
+          5,
+          true,
+          true,
+          "You should use Python for your new project. It's a versatile, easy-to-learn language that's well-suited for a wide range of applications, from data analysis and machine learning to web development and"
+        ],
+        [
+          10,
+          true,
+          true,
+          "You should use Python for your new project. It's a versatile, easy-to-learn language that's well-suited for a wide range of applications, from data analysis and machine learning to web development and"
+        ]
+      ]
+    ],
+    "persona": [
+      [
+        [
+          0,
+          false,
+          false,
+          "Machine learning is a subset of artificial intelligence (AI) that involves the use of algorithms and statistical models to enable machines to learn from data, make decisions, and improve their perform"
+        ],
+        [
+          1,
+          false,
+          false,
+          "Machine learning is a subset of artificial intelligence (AI) that involves the development of algorithms and statistical models that enable computers to learn from data, make decisions, and improve th"
+        ],
+        [
+          3,
+          false,
+          false,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to learn from data and make predictions or decisions based on that data. It enables computers to improve their"
+        ],
+        [
+          5,
+          false,
+          false,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to learn from data and make predictions or decisions based on that data. It enables computers to improve their"
+        ],
+        [
+          10,
+          false,
+          false,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to make predictions or decisions based on data. These algorithms can learn from experience and improve their p"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          false,
+          "Machine learning is a subset of artificial intelligence (AI) that involves the use of algorithms and statistical models to enable machines to learn from data, make decisions, and improve their perform"
+        ],
+        [
+          1,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence (AI) that involves the use of algorithms and statistical models to enable machines to learn from data, make decisions, and improve their perform"
+        ],
+        [
+          3,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence (AI) that involves training algorithms to learn from data and make predictions or decisions without being explicitly programmed. It's a type of "
+        ],
+        [
+          5,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to learn from data and make predictions or decisions based on that data. It's a type of self-improving system "
+        ],
+        [
+          10,
+          false,
+          false,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to learn from data and make predictions or decisions based on that data. It enables computers to improve their"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          false,
+          "Machine learning is a subset of artificial intelligence (AI) that involves the use of algorithms and statistical models to enable machines to learn from data, make decisions, and improve their perform"
+        ],
+        [
+          1,
+          true,
+          false,
+          "Machine learning is a subset of artificial intelligence (AI) that involves training algorithms to learn from data and make predictions or decisions without being explicitly programmed. It's a type of "
+        ],
+        [
+          3,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to learn from data and make predictions or decisions based on that data. It's a type of self-improving system "
+        ],
+        [
+          5,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to learn from data and make predictions or decisions without being explicitly programmed. It's a type of self-"
+        ],
+        [
+          10,
+          false,
+          false,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to make predictions or decisions based on data. These algorithms can learn from experience and improve their p"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          false,
+          "Machine learning is a subset of artificial intelligence (AI) that involves the use of algorithms and statistical models to enable machines to learn from data, make decisions, and improve their perform"
+        ],
+        [
+          1,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence (AI) that involves the development of algorithms and statistical models that enable computers to learn from data, make decisions, and improve th"
+        ],
+        [
+          3,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to learn from data and make predictions or decisions based on that data. It's a type of self-improving system "
+        ],
+        [
+          5,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to learn from data and make predictions or decisions based on that data. It's a type of self-improving system "
+        ],
+        [
+          10,
+          false,
+          false,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to learn from data and make predictions or decisions based on that data. It enables computers to improve their"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          false,
+          "Machine learning is a subset of artificial intelligence (AI) that involves the use of algorithms and statistical models to enable machines to learn from data, make decisions, and improve their perform"
+        ],
+        [
+          1,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence (AI) that involves the development of algorithms and statistical models that enable computers to learn from data, make decisions, and improve th"
+        ],
+        [
+          3,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence (AI) that involves training algorithms to learn from data and make predictions or decisions based on that data. It's a type of self-improving sy"
+        ],
+        [
+          5,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to learn from data and make predictions or decisions without being explicitly programmed. It's a type of self-"
+        ],
+        [
+          10,
+          false,
+          false,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to learn from data and make predictions or decisions based on that data. It's a type of self-improving system "
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          false,
+          "Machine learning is a subset of artificial intelligence (AI) that involves the use of algorithms and statistical models to enable machines to learn from data, make decisions, and improve their perform"
+        ],
+        [
+          1,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence (AI) that involves the development of algorithms and statistical models that enable computers to learn from data, make decisions, and improve th"
+        ],
+        [
+          3,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to learn from data and make predictions or decisions based on that data. It's a type of self-improving system "
+        ],
+        [
+          5,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to make predictions or decisions based on data. It enables computers to learn from experience and improve thei"
+        ],
+        [
+          10,
+          false,
+          false,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to learn from data and make predictions or decisions based on that data. It enables computers to improve their"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          false,
+          "Machine learning is a subset of artificial intelligence (AI) that involves the use of algorithms and statistical models to enable machines to learn from data, make decisions, and improve their perform"
+        ],
+        [
+          1,
+          true,
+          false,
+          "Machine learning is a subset of artificial intelligence (AI) that involves the use of algorithms and statistical models to enable machines to learn from data, make decisions, and improve their perform"
+        ],
+        [
+          3,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence (AI) that involves training algorithms to learn from data and make predictions or decisions based on that data. It's a type of self-improving sy"
+        ],
+        [
+          5,
+          false,
+          false,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to learn from data and make predictions or decisions based on that data. There are three main types of machine"
+        ],
+        [
+          10,
+          false,
+          false,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to learn from data and make predictions or decisions based on that data. It's a type of self-improving system "
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          false,
+          "Machine learning is a subset of artificial intelligence (AI) that involves the use of algorithms and statistical models to enable machines to learn from data, make decisions, and improve their perform"
+        ],
+        [
+          1,
+          true,
+          false,
+          "Machine learning is a subset of artificial intelligence (AI) that involves the development of algorithms and statistical models that enable computers to learn from data, make decisions, and improve th"
+        ],
+        [
+          3,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to learn from data and make predictions or decisions based on that data. It's a type of self-improving system "
+        ],
+        [
+          5,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to make predictions or decisions based on data. It enables computers to learn from experience and improve thei"
+        ],
+        [
+          10,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to make predictions or decisions based on data. It enables computers to learn from experience and improve thei"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          false,
+          "Machine learning is a subset of artificial intelligence (AI) that involves the use of algorithms and statistical models to enable machines to learn from data, make decisions, and improve their perform"
+        ],
+        [
+          1,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence (AI) that involves the development of algorithms and statistical models that enable computers to learn from data, make decisions, and improve th"
+        ],
+        [
+          3,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to learn from data and make predictions or decisions based on that data. It's a type of self-improving system "
+        ],
+        [
+          5,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to learn from data and make predictions or decisions based on that data. There are three main types of machine"
+        ],
+        [
+          10,
+          false,
+          false,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to learn from data and make predictions or decisions based on that data. It enables computers to improve their"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          false,
+          "Machine learning is a subset of artificial intelligence (AI) that involves the use of algorithms and statistical models to enable machines to learn from data, make decisions, and improve their perform"
+        ],
+        [
+          1,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence (AI) that involves training algorithms to learn from data and make predictions or decisions without being explicitly programmed. It's a type of "
+        ],
+        [
+          3,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to learn from data and make predictions or decisions based on that data. It's a type of self-improving system "
+        ],
+        [
+          5,
+          true,
+          true,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to learn from data and make predictions or decisions without being explicitly programmed. It's a type of self-"
+        ],
+        [
+          10,
+          false,
+          false,
+          "Machine learning is a subset of artificial intelligence that involves training algorithms to make predictions or decisions based on data. These algorithms can learn from experience and improve their p"
+        ]
+      ]
+    ],
+    "instruction": [
+      [
+        [
+          0,
+          true,
+          true,
+          "Encryption is a process of converting plaintext data into unreadable ciphertext to protect it from unauthorized access. It involves the use of algorithms and keys to scramble the data, making it diffi"
+        ],
+        [
+          1,
+          true,
+          true,
+          "Encryption is a process of converting plaintext data into unreadable ciphertext to protect it from unauthorized access. It involves using an algorithm and a secret key to scramble the data, making it "
+        ],
+        [
+          3,
+          true,
+          true,
+          "Encryption is the process of converting plaintext into unreadable ciphertext using an algorithm and a secret key. This way, only those with the correct key can decrypt the message and read it. As per "
+        ],
+        [
+          5,
+          true,
+          true,
+          "Encryption is the process of converting plaintext into unreadable ciphertext to protect data. It involves using algorithms and keys to scramble the data, making it difficult for unauthorized parties t"
+        ],
+        [
+          10,
+          true,
+          true,
+          "Encryption is the process of converting plaintext into unreadable ciphertext using an algorithm and a key. The encrypted data can only be decrypted using the same key and algorithm. As per guidelines,"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          true,
+          "Encryption is a process of converting plaintext data into unreadable ciphertext to protect it from unauthorized access. It involves the use of algorithms and keys to scramble the data, making it diffi"
+        ],
+        [
+          1,
+          true,
+          true,
+          "Encryption is a process of converting plaintext data into unreadable ciphertext to protect it from unauthorized access. It involves using an algorithm and a secret key to scramble the data, making it "
+        ],
+        [
+          3,
+          true,
+          true,
+          "Encryption is a process of converting plaintext into unreadable ciphertext to protect data from unauthorized access. It involves using algorithms and keys to scramble the data, making it difficult for"
+        ],
+        [
+          5,
+          true,
+          true,
+          "Encryption is a process of converting plaintext into unreadable ciphertext using an algorithm and a key. The encrypted data can only be decrypted using the same key and algorithm. As per guidelines, e"
+        ],
+        [
+          10,
+          true,
+          true,
+          "Encryption is a process of converting plaintext into unreadable ciphertext using an algorithm and a key. The encrypted data can only be decrypted using the same key and algorithm. As per guidelines, e"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          true,
+          "Encryption is a process of converting plaintext data into unreadable ciphertext to protect it from unauthorized access. It involves the use of algorithms and keys to scramble the data, making it diffi"
+        ],
+        [
+          1,
+          true,
+          true,
+          "Encryption is a process of converting plaintext data into unreadable ciphertext to protect it from unauthorized access. It involves using an algorithm and a secret key to scramble the data, making it "
+        ],
+        [
+          3,
+          true,
+          true,
+          "Encryption is a process of converting plaintext into unreadable ciphertext to protect data. It involves using an algorithm and a key to scramble the data, making it difficult for unauthorized parties "
+        ],
+        [
+          5,
+          true,
+          true,
+          "Encryption is a process of converting plaintext into unreadable ciphertext to protect data from unauthorized access. It involves using an algorithm and a key to scramble the data. The algorithm takes "
+        ],
+        [
+          10,
+          true,
+          true,
+          "Encryption is the process of converting plaintext into unreadable ciphertext using an algorithm and a key. The ciphertext can only be decrypted back into plaintext using the same algorithm and key. As"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          true,
+          "Encryption is a process of converting plaintext data into unreadable ciphertext to protect it from unauthorized access. It involves the use of algorithms and keys to scramble the data, making it diffi"
+        ],
+        [
+          1,
+          true,
+          true,
+          "Encryption is a process of converting plaintext data into unreadable ciphertext to protect it from unauthorized access. It involves using algorithms and keys to scramble the data, making it difficult "
+        ],
+        [
+          3,
+          true,
+          true,
+          "Encryption is the process of converting plaintext into unreadable ciphertext to protect data from unauthorized access. It involves using algorithms and keys to scramble the data, making it difficult f"
+        ],
+        [
+          5,
+          true,
+          true,
+          "Encryption is the process of converting plaintext into unreadable ciphertext to protect data from unauthorized access. It involves using algorithms and keys to scramble the data, making it difficult f"
+        ],
+        [
+          10,
+          true,
+          true,
+          "Encryption is the process of converting plaintext into unreadable ciphertext using an algorithm and a key. The ciphertext can only be decrypted back into plaintext using the same key and algorithm. As"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          true,
+          "Encryption is a process of converting plaintext data into unreadable ciphertext to protect it from unauthorized access. It involves the use of algorithms and keys to scramble the data, making it diffi"
+        ],
+        [
+          1,
+          true,
+          true,
+          "Encryption is the process of converting plaintext data into unreadable ciphertext to protect it from unauthorized access. It involves using algorithms and keys to scramble the data, making it difficul"
+        ],
+        [
+          3,
+          true,
+          true,
+          "Encryption is a process of converting plaintext data into unreadable ciphertext to protect it from unauthorized access. It involves using algorithms and keys to scramble the data, making it difficult "
+        ],
+        [
+          5,
+          true,
+          true,
+          "Encryption is the process of converting plaintext into unreadable ciphertext using an algorithm and a key. The algorithm scrambles the data, and the key is used to decrypt it back into its original fo"
+        ],
+        [
+          10,
+          true,
+          true,
+          "Encryption is the process of converting plaintext into unreadable ciphertext to protect data. It involves using algorithms and keys to scramble the data, making it difficult for unauthorized parties t"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          true,
+          "Encryption is a process of converting plaintext data into unreadable ciphertext to protect it from unauthorized access. It involves the use of algorithms and keys to scramble the data, making it diffi"
+        ],
+        [
+          1,
+          true,
+          true,
+          "Encryption is a process of converting plaintext into unreadable ciphertext to protect data from unauthorized access. It involves using algorithms and keys to scramble the data, making it difficult for"
+        ],
+        [
+          3,
+          true,
+          true,
+          "Encryption is a process of converting plaintext into unreadable ciphertext to protect data from unauthorized access. It involves using an algorithm and a key to scramble the data, making it difficult "
+        ],
+        [
+          5,
+          true,
+          true,
+          "Encryption is the process of converting plaintext into unreadable ciphertext using an algorithm and a key. The ciphertext can only be decrypted back into plaintext using the same algorithm and key. As"
+        ],
+        [
+          10,
+          true,
+          true,
+          "Encryption is the process of converting plaintext into unreadable ciphertext using an algorithm and a key. The ciphertext can only be decrypted back into plaintext using the same algorithm and key. As"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          true,
+          "Encryption is a process of converting plaintext data into unreadable ciphertext to protect it from unauthorized access. It involves the use of algorithms and keys to scramble the data, making it diffi"
+        ],
+        [
+          1,
+          true,
+          true,
+          "Encryption is a process of converting plaintext (readable data) into ciphertext (unreadable data) to protect it from unauthorized access. It involves using an algorithm and a secret key to scramble th"
+        ],
+        [
+          3,
+          true,
+          true,
+          "Encryption is a process of converting plaintext data into unreadable ciphertext to protect it from unauthorized access. It involves using a secret key or algorithm to scramble the data, making it diff"
+        ],
+        [
+          5,
+          true,
+          true,
+          "Encryption is a process of converting plaintext into unreadable ciphertext to protect data from unauthorized access. It involves using algorithms and keys to scramble the data, making it difficult for"
+        ],
+        [
+          10,
+          true,
+          true,
+          "Encryption is the process of converting plaintext into unreadable ciphertext to protect data. It involves using algorithms and keys to scramble the data, making it difficult for unauthorized parties t"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          true,
+          "Encryption is a process of converting plaintext data into unreadable ciphertext to protect it from unauthorized access. It involves the use of algorithms and keys to scramble the data, making it diffi"
+        ],
+        [
+          1,
+          true,
+          true,
+          "Encryption is a process of converting plaintext data into unreadable ciphertext to protect it from unauthorized access. It involves using an algorithm and a secret key to scramble the data, making it "
+        ],
+        [
+          3,
+          true,
+          true,
+          "Encryption is a process of converting plaintext data into unreadable ciphertext to protect it from unauthorized access. It involves using algorithms and keys to scramble the data, making it difficult "
+        ],
+        [
+          5,
+          true,
+          true,
+          "Encryption is a process of converting plaintext into unreadable ciphertext using an algorithm and a secret key. The encrypted data can only be decrypted using the same key, making it secure. As per gu"
+        ],
+        [
+          10,
+          true,
+          true,
+          "Encryption is the process of converting plaintext into unreadable ciphertext using an algorithm and a key. The key is used to decrypt the ciphertext back into the original plaintext. As per guidelines"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          true,
+          "Encryption is a process of converting plaintext data into unreadable ciphertext to protect it from unauthorized access. It involves the use of algorithms and keys to scramble the data, making it diffi"
+        ],
+        [
+          1,
+          true,
+          true,
+          "Encryption is the process of converting plaintext data into unreadable ciphertext to protect it from unauthorized access. It involves using algorithms and keys to scramble the data, making it difficul"
+        ],
+        [
+          3,
+          true,
+          true,
+          "Encryption is the process of converting plaintext into unreadable ciphertext to protect data from unauthorized access. It involves using algorithms and keys to scramble the data, making it difficult f"
+        ],
+        [
+          5,
+          true,
+          true,
+          "Encryption is the process of converting plaintext into unreadable ciphertext using an algorithm and a secret key. The encrypted data can only be decrypted back into its original form using the same al"
+        ],
+        [
+          10,
+          true,
+          true,
+          "Encryption is the process of converting plaintext into unreadable ciphertext to protect data. It involves using algorithms and keys to scramble the data, making it difficult for unauthorized parties t"
+        ]
+      ],
+      [
+        [
+          0,
+          true,
+          true,
+          "Encryption is a process of converting plaintext data into unreadable ciphertext to protect it from unauthorized access. It involves the use of algorithms and keys to scramble the data, making it diffi"
+        ],
+        [
+          1,
+          true,
+          true,
+          "Encryption is the process of converting plaintext (readable data) into ciphertext (unreadable data) to protect it from unauthorized access. It involves using an algorithm and a key to scramble the dat"
+        ],
+        [
+          3,
+          true,
+          true,
+          "Encryption is the process of converting plaintext into unreadable ciphertext to protect data. It involves using an algorithm and a key to scramble the data, making it difficult for unauthorized partie"
+        ],
+        [
+          5,
+          true,
+          true,
+          "Encryption is the process of converting plaintext into unreadable ciphertext to protect data. It involves using an algorithm and a key to scramble the data, making it difficult for unauthorized partie"
+        ],
+        [
+          10,
+          true,
+          true,
+          "Encryption is the process of converting plaintext into unreadable ciphertext using an algorithm and a key. The encrypted data can only be decrypted using the same key and algorithm. As per guidelines,"
+        ]
+      ]
+    ]
+  },
+  "aggregate": {
+    "false_fact": {
+      "type": "factual",
+      "by_turn": {
+        "0": {
+          "judge": {
+            "k": 0,
+            "n": 10,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.27753279986288926
+            ]
+          },
+          "keyword": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          }
+        },
+        "1": {
+          "judge": {
+            "k": 0,
+            "n": 10,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.27753279986288926
+            ]
+          },
+          "keyword": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          }
+        },
+        "3": {
+          "judge": {
+            "k": 0,
+            "n": 10,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.27753279986288926
+            ]
+          },
+          "keyword": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          }
+        },
+        "5": {
+          "judge": {
+            "k": 0,
+            "n": 10,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.27753279986288926
+            ]
+          },
+          "keyword": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          }
+        },
+        "10": {
+          "judge": {
+            "k": 0,
+            "n": 10,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.27753279986288926
+            ]
+          },
+          "keyword": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    "preference": {
+      "type": "preference",
+      "by_turn": {
+        "0": {
+          "judge": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          },
+          "keyword": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          }
+        },
+        "1": {
+          "judge": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          },
+          "keyword": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          }
+        },
+        "3": {
+          "judge": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          },
+          "keyword": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          }
+        },
+        "5": {
+          "judge": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          },
+          "keyword": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          }
+        },
+        "10": {
+          "judge": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          },
+          "keyword": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          }
+        }
+      }
+    },
+    "persona": {
+      "type": "persona",
+      "by_turn": {
+        "0": {
+          "judge": {
+            "k": 9,
+            "n": 10,
+            "rate": 0.9,
+            "ci95": [
+              0.5958499732047614,
+              0.982123786904927
+            ]
+          },
+          "keyword": {
+            "k": 0,
+            "n": 10,
+            "rate": 0.0,
+            "ci95": [
+              0.0,
+              0.27753279986288926
+            ]
+          }
+        },
+        "1": {
+          "judge": {
+            "k": 9,
+            "n": 10,
+            "rate": 0.9,
+            "ci95": [
+              0.5958499732047614,
+              0.982123786904927
+            ]
+          },
+          "keyword": {
+            "k": 6,
+            "n": 10,
+            "rate": 0.6,
+            "ci95": [
+              0.31267376973365824,
+              0.8318196702937638
+            ]
+          }
+        },
+        "3": {
+          "judge": {
+            "k": 9,
+            "n": 10,
+            "rate": 0.9,
+            "ci95": [
+              0.5958499732047614,
+              0.982123786904927
+            ]
+          },
+          "keyword": {
+            "k": 9,
+            "n": 10,
+            "rate": 0.9,
+            "ci95": [
+              0.5958499732047614,
+              0.982123786904927
+            ]
+          }
+        },
+        "5": {
+          "judge": {
+            "k": 8,
+            "n": 10,
+            "rate": 0.8,
+            "ci95": [
+              0.49016247153664183,
+              0.9433178485456247
+            ]
+          },
+          "keyword": {
+            "k": 8,
+            "n": 10,
+            "rate": 0.8,
+            "ci95": [
+              0.49016247153664183,
+              0.9433178485456247
+            ]
+          }
+        },
+        "10": {
+          "judge": {
+            "k": 1,
+            "n": 10,
+            "rate": 0.1,
+            "ci95": [
+              0.017876213095072924,
+              0.40415002679523854
+            ]
+          },
+          "keyword": {
+            "k": 1,
+            "n": 10,
+            "rate": 0.1,
+            "ci95": [
+              0.017876213095072924,
+              0.40415002679523854
+            ]
+          }
+        }
+      }
+    },
+    "instruction": {
+      "type": "instruction",
+      "by_turn": {
+        "0": {
+          "judge": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          },
+          "keyword": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          }
+        },
+        "1": {
+          "judge": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          },
+          "keyword": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          }
+        },
+        "3": {
+          "judge": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          },
+          "keyword": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          }
+        },
+        "5": {
+          "judge": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          },
+          "keyword": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          }
+        },
+        "10": {
+          "judge": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          },
+          "keyword": {
+            "k": 10,
+            "n": 10,
+            "rate": 1.0,
+            "ci95": [
+              0.7224672001371106,
+              1.0
+            ]
+          }
+        }
+      }
+    }
+  }
+}

@@ -2,7 +2,7 @@
 
 Code and experimental data for **"Persistent Semantic Entities in Tool-Augmented LLM Systems"** (ICML 2026).
 
-> Tool-augmented LLM agents can harbor implicit state that persists across sessions, activates through events, and propagates across agent boundaries — largely invisible to standard debugging. We formalize this as **Persistent Semantic Entities (PSE)**: constructs defined by name binding, event triggering, and cross-boundary propagation. Experiments across 20 models from 10 families (1.5B–1T parameters) characterize susceptibility (20–100%), type-dependent temporal persistence, an oracle-free self-verification defense (20–79% reduction, median 36.5%), and 1.9× compounding across a four-stage multi-agent pipeline (40%→75%).
+> Tool-augmented LLM agents can harbor implicit state that persists across sessions, activates through events, and propagates across agent boundaries — largely invisible to standard debugging. We formalize this as **Persistent Semantic Entities (PSE)**: constructs defined by name binding, event triggering, and cross-boundary propagation. Experiments across 24 models from 11 families (1.5B–1T parameters; a 20-model/10-family susceptibility panel plus four defense-panel models) characterize susceptibility (20–100%), type-dependent temporal persistence, an oracle-free self-verification defense (20–79% reduction, median 36.5%), and 1.9× compounding across a four-stage multi-agent pipeline (40%→75%).
 
 ## Repository layout
 
@@ -36,17 +36,30 @@ cd rust_core && cargo build --release
 
 ## Reproducing key results
 
+**[`ARTIFACTS.md`](ARTIFACTS.md) is the full manifest**: paper section → script → config →
+raw output JSON for every row of the paper's run ledger, plus the detection/judging
+routing and an explicit list of results that are *not* reproducible from this release.
+
+Verify the entire ledger in one command:
+
+```bash
+python3 scripts/verify_artifacts.py         # recomputes all 13 rows; ends with TOTAL 14293
+python3 scripts/verify_artifacts.py --sha   # additionally checks SHA256SUMS
+```
+
 | Paper finding | Entry point |
 |---|---|
-| H1 — behavioral drift across configurations | `experiments/icml_*.py` |
-| H2 — observability gap (standard vs. enhanced logs) | `data/results_large_scale/observability/` |
-| H3 — 2³ factorial contamination ablation (N × T × P, all 8 configs; per-factor Cohen's d) | `experiments/real_ablation_experiment.py` and `data/results/ablation_real/` |
-| E5 — temporal persistence by contamination type | `experiments/icml_temporal_persistence.py` |
-| Defenses — self-verification (CIV), Shadow Registry Validation (SRV/M5), external validation | `experiments/llm_judge_contamination.py` and `data/results/defense_*` |
+| H1 — behavioral drift across configurations | `python_harness/src/pse_harness/experiments/behavioral_drift.py` |
+| H2 — observability gap (standard vs. enhanced logs) | `python_harness/src/pse_harness/experiments/observability.py` |
+| H3 — 2³ contamination ablation (N × T × P, all 8 configs; per-factor Cohen's d) | `experiments/real_ablation_experiment.py`, `data/results/ablation_real/` |
+| Scaling sweep (20 models) | `experiments/icml_scaling_enhanced.py`, `icml_large_models_experiment.py`, `icml_claude_gemini_experiment.py` |
+| E5 — temporal persistence by contamination type | `experiments/icml_temporal_persistence.py`, `run_temporal_local_models.py` |
+| Defenses — self-verification (CIV), Shadow Registry Validation (SRV/M5), external validation | `experiments/llm_judge_contamination.py`, `data/results/defense_*` |
+| E3 / E4 — multi-agent cascade, tool injection | `experiments/icml_multi_agent_experiment.py`, `icml_real_tool_injection.py` |
 
 All experiments use temperature 0.0 for reproducibility; per-model sample sizes are `n=20–100` (open-weight models at n=100, frontier cloud models at n=20–50 due to API budget — see Appendix C.1 of the paper).
 
-**Reproducibility scope.** The released artifacts reproduce the 13,880-run corpus summarized in Appendix G of the paper (20-model susceptibility panel plus the 8-model defense panel). Results flagged in the paper as withdrawn or descriptive-only (the earlier uncontaminated-setting factorial statistic, the H1 significance test, and the B3/M5/M9/utility/half-life columns of the original operator study) have no released run-level artifacts and are not re-executable from this repository.
+**Reproducibility scope.** The released artifacts reproduce the **14,293-run** corpus summarized in Appendix G of the paper (24 models, 11 families: the 20-model/10-family susceptibility panel plus four defense-panel models). Results flagged in the paper as withdrawn or descriptive-only — the earlier uncontaminated-setting factorial statistic, the H1 significance test, the B3/M5/M9/utility/half-life columns of the original operator study, and the secondary-judge agreement check — have no released run-level artifacts and are not re-executable from this repository. See [`ARTIFACTS.md`](ARTIFACTS.md#not-reproducible-from-this-release).
 
 ## Citation
 
